@@ -6,6 +6,8 @@
     "contact_email": "mailtomidoo@gmail.com",
     "admin_password_hash": "",
     "update_log": [
+      "2026-12-03 🆕 新增：localsend（⭐ 102,112）| AirDrop 的开源跨平台替代品 作为 GitHub 上最受欢迎的项目之一，它的成熟度和生态远超同类替代品。",
+      "2026-12-03 🆕 新增：astuto（⭐ 2,341）| 免费、开源、自托管的客户反馈工具 虽然 Star 数不算顶尖，但功能已相当成熟，是值得一试的开源替代品。",
       "2026-12-02 🆕 新增：coolify（⭐ 67,520）| An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that ...",
       "2026-12-02 🆕 新增：chatwoot（⭐ 40,924）| Open-source live-chat, email support, omni-channel desk. An alternative to Inter...",
       "2026-12-01 🆕 新增：PSTCollectionView（⭐ 2,527）| Open Source, 100% API compatible replacement of UICollectionView for iOS4.3+",
@@ -33,9 +35,7 @@
       "2026-11-23 🆕 新增：chatwoot（⭐ 40,376）| Open-source live-chat, email support, omni-channel desk. An alternative to Inter...",
       "2026-11-22 🆕 新增：rustdesk（⭐ 130,671）| An open-source remote desktop application designed for self-hosting, as an alter...",
       "2026-11-22 🆕 新增：second-brain-cloudflare（⭐ 870）| One memory layer, every AI tool. Store anything once — recall it in Claude, Chat...",
-      "2026-11-21 🆕 新增：openscreen（⭐ 40,032）| Create stunning demos for free. Open-source, no subscriptions, no watermarks, an...",
-      "2026-11-21 🆕 新增：legendary（⭐ 5,361）| Legendary - A free and open-source replacement for the Epic Games Launcher",
-      "2026-11-21 🆕 新增：dokploy（⭐ 38,628）| Open Source Alternative to Vercel, Netlify and Heroku."
+      "2026-11-21 🆕 新增：openscreen（⭐ 40,032）| Create stunning demos for free. Open-source, no subscriptions, no watermarks, an..."
     ],
     "ads": {
       "sidebar_top": "",
@@ -97,11 +97,10 @@
       "slug": "stable-diffusion-webui",
       "category": "ai-agent",
       "github_url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "stars": 165419,
+      "stars": 165423,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 165336,
         "2026-11-19": 165339,
         "2026-11-20": 165363,
         "2026-11-21": 165368,
@@ -115,7 +114,8 @@
         "2026-11-29": 165405,
         "2026-11-30": 165429,
         "2026-12-01": 165412,
-        "2026-12-02": 165419
+        "2026-12-02": 165419,
+        "2026-12-03": 165423
       },
       "description_zh": "Stable Diffusion WebUI 是目前最流行的开源 AI 绘画工具，由 AUTOMATIC1111 开发。它提供了直观的网页操作界面，支持文生图、图生图、图像修复、超分辨率放大等多种强大功能。用户可以通过丰富的扩展插件增强功能，支持多种模型切换，社区活跃教程丰富。",
       "description_en": "Stable Diffusion web UI A web interface for Stable Diffusion, implemented using Gradio library. Features Detailed feature showcase with images: - Original txt2img and img2img modes - One click install and run script (but you still must install python and git) - Outpainting - Inpainting - Color Sketch - Prompt Matrix - Stable Diffusion Upscale - Attention, specify parts of text that the model should pay more attention to - a man in a ((tuxedo)) - will pay more attention to tuxedo - a man in a (tu",
@@ -168,11 +168,10 @@
       "slug": "gimp",
       "category": "design-tools",
       "github_url": "https://github.com/GNOME/gimp",
-      "stars": 6639,
+      "stars": 6641,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 6596,
         "2026-11-19": 6600,
         "2026-11-20": 6604,
         "2026-11-21": 6606,
@@ -186,7 +185,8 @@
         "2026-11-29": 6633,
         "2026-11-30": 6634,
         "2026-12-01": 6635,
-        "2026-12-02": 6639
+        "2026-12-02": 6639,
+        "2026-12-03": 6641
       },
       "description_zh": "GIMP（GNU Image Manipulation Program）是开源社区最知名的图像编辑软件，被誉为免费版的 Photoshop。它支持图层管理、通道操作、蒙版编辑、色彩调整、滤镜特效等专业功能，可以处理各种常见的图片格式。",
       "description_en": "Read-only mirror of",
@@ -207,11 +207,10 @@
       "slug": "libreoffice",
       "category": "office-productivity",
       "github_url": "https://github.com/LibreOffice/core",
-      "stars": 4730,
+      "stars": 4732,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 4655,
         "2026-11-19": 4663,
         "2026-11-20": 4663,
         "2026-11-21": 4668,
@@ -225,7 +224,8 @@
         "2026-11-29": 4719,
         "2026-11-30": 4721,
         "2026-12-01": 4726,
-        "2026-12-02": 4730
+        "2026-12-02": 4730,
+        "2026-12-03": 4732
       },
       "description_zh": "LibreOffice 是自由开源办公套件的标杆，包含 Writer、Calc、Impress、Draw、Base 和 Math 六大组件。它全面兼容 Microsoft Office 格式，支持 ODF 开放文档标准，可跨平台运行。",
       "description_en": "Read-only LibreOffice core repo - no pull request (use gerrit instead - don't download zip, use instead",
@@ -246,11 +246,10 @@
       "slug": "langchain",
       "category": "ai-agent",
       "github_url": "https://github.com/langchain-ai/langchain",
-      "stars": 150306,
+      "stars": 150360,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 149823,
         "2026-11-19": 149862,
         "2026-11-20": 149940,
         "2026-11-21": 149986,
@@ -264,7 +263,8 @@
         "2026-11-29": 150120,
         "2026-11-30": 150167,
         "2026-12-01": 150238,
-        "2026-12-02": 150306
+        "2026-12-02": 150306,
+        "2026-12-03": 150360
       },
       "description_zh": "LangChain 是当前最流行的 LLM 应用开发框架，支持 Python 和 JavaScript。它提供了链式调用、智能代理、记忆管理、向量检索等核心模块，让开发者可以快速构建基于 GPT、Claude、Llama 等大模型的应用。",
       "description_en": "The agent engineering platform. LangChain is a framework for building agents and LLM-powered applications. It helps you chain together interoperable components and third-party integrations to simplify AI application development — all while future-proofing decisions as the underlying technology evolves. [!TIP] Just getting started? Check out Deep Agents — a higher-level package built on LangChain for agents that have built-in capabilities for common usage patterns such as planning, subagents, fil",
@@ -311,11 +311,10 @@
       "slug": "comfyui",
       "category": "ai-agent",
       "github_url": "https://github.com/comfyanonymous/ComfyUI",
-      "stars": 149644,
+      "stars": 149817,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 147400,
         "2026-11-19": 147554,
         "2026-11-20": 147710,
         "2026-11-21": 147865,
@@ -329,7 +328,8 @@
         "2026-11-29": 149093,
         "2026-11-30": 149275,
         "2026-12-01": 149468,
-        "2026-12-02": 149644
+        "2026-12-02": 149644,
+        "2026-12-03": 149817
       },
       "description_zh": "ComfyUI 是一款基于节点的 Stable Diffusion 工作流工具，以灵活性和可复现性著称。用户可以通过拖拽和连接节点来构建复杂的图像生成流水线，精确控制每一步的处理过程。",
       "description_en": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
@@ -344,6 +344,18 @@
       "featured": false,
       "date_added": "2026-05-04",
       "discussions": [
+        {
+          "title": "GCMP: a LoRA alternative that trains with the Train LoRA node and loads with Load LoRA (27–67x smaller files)",
+          "url": "https://github.com/Comfy-Org/ComfyUI/discussions/18139",
+          "created_at": "2026-12-03T06:24:44Z",
+          "author": "thousandml"
+        },
+        {
+          "title": "GCMP: a LoRA alternative that trains with the Train LoRA node and loads with Load LoRA (27–67x smaller files)",
+          "url": "https://github.com/Comfy-Org/ComfyUI/discussions/18138",
+          "created_at": "2026-12-03T06:23:22Z",
+          "author": "textclf-api"
+        },
         {
           "title": "Preview a video price in a ComfyUI canvas before generating",
           "url": "https://github.com/Comfy-Org/ComfyUI/discussions/18115",
@@ -361,18 +373,6 @@
           "url": "https://github.com/Comfy-Org/ComfyUI/discussions/18104",
           "created_at": "2026-12-01T18:34:33Z",
           "author": "comfyshop"
-        },
-        {
-          "title": "Wan 2.2 5B image-to-video on an Intel Arc iGPU (31.5 GB unified memory) — full config + measured motion limits",
-          "url": "https://github.com/Comfy-Org/ComfyUI/discussions/18089",
-          "created_at": "2026-12-01T10:20:52Z",
-          "author": "whyissodifficult"
-        },
-        {
-          "title": "Show and tell: Shotline, an offline shot planner for AI video workflows",
-          "url": "https://github.com/Comfy-Org/ComfyUI/discussions/18046",
-          "created_at": "2026-11-29T06:52:20Z",
-          "author": "Naicong10"
         }
       ]
     },
@@ -382,11 +382,10 @@
       "slug": "audacity",
       "category": "media-video",
       "github_url": "https://github.com/audacity/audacity",
-      "stars": 19236,
+      "stars": 19244,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 19100,
         "2026-11-19": 19101,
         "2026-11-20": 19115,
         "2026-11-21": 19124,
@@ -400,7 +399,8 @@
         "2026-11-29": 19210,
         "2026-11-30": 19237,
         "2026-12-01": 19226,
-        "2026-12-02": 19236
+        "2026-12-02": 19236,
+        "2026-12-03": 19244
       },
       "description_zh": "Audacity 是最知名的开源音频编辑软件，已持续开发超过 20 年。它支持多轨录音和编辑，内置丰富的音效处理功能，支持导入导出多种格式，可安装第三方插件扩展功能。",
       "description_en": "Audacity Audacity is an easy-to-use, multi-track audio editor and recorder for Windows, macOS, GNU/Linux and other operating systems. More info can be found on This repository is currently undergoing major structural change. We're currently working on Audacity 4, which means an entirely new UI and also refactorings aplenty. As such, the master branch is currently not particularly friendly to new contributors. It is still possible to submit patches to Audacity 3.x; make sure you branch off audaci",
@@ -415,6 +415,12 @@
       "featured": false,
       "date_added": "2026-05-04",
       "discussions": [
+        {
+          "title": "[Audacity 4] Shortcuts and user experience",
+          "url": "https://github.com/audacity/audacity/discussions/12962",
+          "created_at": "2026-12-03T14:23:05Z",
+          "author": "marchewek"
+        },
         {
           "title": "Why doesn't the Macro Manager work on .Opus file format? Could the functionality be extended please?",
           "url": "https://github.com/audacity/audacity/discussions/12932",
@@ -438,12 +444,6 @@
           "url": "https://github.com/audacity/audacity/discussions/12656",
           "created_at": "2026-11-02T10:01:34Z",
           "author": "kryksyh"
-        },
-        {
-          "title": "Feature Request: bring back \"Change Speed and Pitch\" (or classic tape-style slowdown) for ear-transcription workflows",
-          "url": "https://github.com/audacity/audacity/discussions/12621",
-          "created_at": "2026-10-28T22:13:26Z",
-          "author": "Luthien-in-edhil"
         }
       ]
     },
@@ -453,11 +453,10 @@
       "slug": "ollama",
       "category": "ai-agent",
       "github_url": "https://github.com/ollama/ollama",
-      "stars": 188875,
+      "stars": 189016,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 187466,
         "2026-11-19": 187567,
         "2026-11-20": 187687,
         "2026-11-21": 187783,
@@ -471,7 +470,8 @@
         "2026-11-29": 188436,
         "2026-11-30": 188568,
         "2026-12-01": 188723,
-        "2026-12-02": 188875
+        "2026-12-02": 188875,
+        "2026-12-03": 189016
       },
       "description_zh": "Ollama 是一个让你在本地电脑上轻松运行大语言模型的开源工具。它支持 Llama 3、Mistral、Gemma、Qwen、DeepSeek 等众多主流开源模型，只需一条命令就能下载并启动模型服务。",
       "description_en": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
@@ -492,11 +492,10 @@
       "slug": "adguardhome",
       "category": "security-privacy",
       "github_url": "https://github.com/AdguardTeam/AdGuardHome",
-      "stars": 39019,
+      "stars": 39051,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 38544,
         "2026-11-19": 38565,
         "2026-11-20": 38603,
         "2026-11-21": 38676,
@@ -510,7 +509,8 @@
         "2026-11-29": 38925,
         "2026-11-30": 38957,
         "2026-12-01": 38994,
-        "2026-12-02": 39019
+        "2026-12-02": 39019,
+        "2026-12-03": 39051
       },
       "description_zh": "免费开源、功能强大的全网络广告和跟踪器拦截 DNS 服务器。一次设置即可保护家中所有设备，支持自定义过滤规则，是商业 DNS 过滤服务的最佳开源替代品。",
       "description_en": "&nbsp; Privacy protection center for you and your devices Free and open source, powerful network-wide ads & trackers blocking DNS server. AdGuard.com Wiki Reddit Twitter Telegram AdGuard Home is a network-wide software for blocking ads and tracking. After you set it up, it'll cover ALL your home devices, and you don't need any client-side software for that. It operates as a DNS server that re-routes tracking domains to a “black hole”, thus preventing your devices from connecting to those servers",
@@ -525,6 +525,18 @@
       "featured": false,
       "date_added": "2026-05-05",
       "discussions": [
+        {
+          "title": "mx query",
+          "url": "https://github.com/AdguardTeam/AdGuardHome/discussions/8804",
+          "created_at": "2026-12-03T17:55:40Z",
+          "author": "DroidProger"
+        },
+        {
+          "title": "Blocked Servicves?",
+          "url": "https://github.com/AdguardTeam/AdGuardHome/discussions/8802",
+          "created_at": "2026-12-02T20:38:17Z",
+          "author": "guldhammer72"
+        },
         {
           "title": "AdDroid Home | Unofficial open-source Material 3 Android client for AdGuard Home",
           "url": "https://github.com/AdguardTeam/AdGuardHome/discussions/8798",
@@ -542,18 +554,6 @@
           "url": "https://github.com/AdguardTeam/AdGuardHome/discussions/8783",
           "created_at": "2026-11-25T10:46:47Z",
           "author": "Linx-ESP"
-        },
-        {
-          "title": "Love the new UI",
-          "url": "https://github.com/AdguardTeam/AdGuardHome/discussions/8771",
-          "created_at": "2026-11-23T14:13:30Z",
-          "author": "Generalnoob"
-        },
-        {
-          "title": "How can AdGuard Home apply different DNS filtering policies to multiple Windows users sharing one PC and IP address?",
-          "url": "https://github.com/AdguardTeam/AdGuardHome/discussions/8764",
-          "created_at": "2026-11-23T02:00:14Z",
-          "author": "topiroh-labs"
         }
       ]
     },
@@ -563,11 +563,10 @@
       "slug": "qbittorrent",
       "category": "system-utils",
       "github_url": "https://github.com/qbittorrent/qBittorrent",
-      "stars": 42165,
+      "stars": 42198,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 41707,
         "2026-11-19": 41735,
         "2026-11-20": 41752,
         "2026-11-21": 41776,
@@ -581,7 +580,8 @@
         "2026-11-29": 42048,
         "2026-11-30": 42081,
         "2026-12-01": 42124,
-        "2026-12-02": 42165
+        "2026-12-02": 42165,
+        "2026-12-03": 42198
       },
       "description_zh": "轻量级开源 BT 下载工具，无广告无捆绑，界面简洁功能全面。支持磁力链接、RSS 订阅、远程控制等高级功能，是 uTorrent 的最佳开源替代品。",
       "description_en": "qBittorrent - A BitTorrent client in Qt qBittorrent is a [BitTorrent] client programmed in C++ / Qt that uses [libtorrent] (sometimes called libtorrent-rasterbar) by Arvid Norberg. It aims to be a good alternative to all other BitTorrent clients out there. qBittorrent is fast, stable and provides Unicode support as well as many features. The free [IP to Country Lite database] by [DB-IP] is used for resolving the countries of peers. The database is licensed under the [Creative Commons Attribution",
@@ -634,11 +634,10 @@
       "slug": "flameshot",
       "category": "system-utils",
       "github_url": "https://github.com/flameshot-org/flameshot",
-      "stars": 31792,
+      "stars": 31801,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 31579,
         "2026-11-19": 31586,
         "2026-11-20": 31598,
         "2026-11-21": 31604,
@@ -652,7 +651,8 @@
         "2026-11-29": 31756,
         "2026-11-30": 31763,
         "2026-12-01": 31780,
-        "2026-12-02": 31792
+        "2026-12-02": 31792,
+        "2026-12-03": 31801
       },
       "description_zh": "直观的开源截图工具，带有丰富的标注功能。支持矩形、圆形、箭头、文字、模糊等标注方式，截图后可一键上传或保存，是 Snagit 的轻量级免费替代品。",
       "description_en": "Powerful yet simple to use screenshot software :desktop computer: :camera flash:",
@@ -667,6 +667,12 @@
       "featured": false,
       "date_added": "2026-05-05",
       "discussions": [
+        {
+          "title": "Added Flameshot to OpenStore (open-source desktop app store for GitHub Releases)",
+          "url": "https://github.com/flameshot-org/flameshot/discussions/5084",
+          "created_at": "2026-12-03T14:15:10Z",
+          "author": "marlonferreira1800-hue"
+        },
         {
           "title": "Tiny issue with Hyprland support",
           "url": "https://github.com/flameshot-org/flameshot/discussions/5071",
@@ -690,12 +696,6 @@
           "url": "https://github.com/flameshot-org/flameshot/discussions/5021",
           "created_at": "2026-10-27T18:58:24Z",
           "author": "st40s"
-        },
-        {
-          "title": "Name the file when saving a screenshot",
-          "url": "https://github.com/flameshot-org/flameshot/discussions/5011",
-          "created_at": "2026-10-20T16:35:40Z",
-          "author": "tsimoes79"
         }
       ]
     },
@@ -705,11 +705,10 @@
       "slug": "chatgpt-next-web",
       "category": "ai-agent",
       "github_url": "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web",
-      "stars": 88999,
+      "stars": 88995,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 88972,
         "2026-11-19": 88978,
         "2026-11-20": 88988,
         "2026-11-21": 88981,
@@ -723,7 +722,8 @@
         "2026-11-29": 88985,
         "2026-11-30": 88989,
         "2026-12-01": 88996,
-        "2026-12-02": 88999
+        "2026-12-02": 88999,
+        "2026-12-03": 88995
       },
       "description_zh": "✨ 轻快的AI助手。支持： Web iOS MacOS Android Linux Windows 作为 GitHub 上最受欢迎的项目之一，它的成熟度和生态远超同类替代品。",
       "description_en": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
@@ -775,11 +775,10 @@
       "slug": "directus",
       "category": "dev-tools",
       "github_url": "https://github.com/directus/directus",
-      "stars": 38817,
+      "stars": 38832,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 38749,
         "2026-11-19": 38765,
         "2026-11-20": 38602,
         "2026-11-21": 38612,
@@ -793,7 +792,8 @@
         "2026-11-29": 38739,
         "2026-11-30": 38756,
         "2026-12-01": 38782,
-        "2026-12-02": 38817
+        "2026-12-02": 38817,
+        "2026-12-03": 38832
       },
       "description_zh": "适用于您所有项目的灵活后端🐰 将您的数据库转变为无头 CMS、管理面板或具有自定义 UI、即时 API、身份验证等的应用程序。",
       "description_en": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
@@ -845,11 +845,10 @@
       "slug": "supabase",
       "category": "dev-tools",
       "github_url": "https://github.com/supabase/supabase",
-      "stars": 115774,
+      "stars": 115825,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 115234,
         "2026-11-19": 115118,
         "2026-11-20": 115183,
         "2026-11-21": 115208,
@@ -863,7 +862,8 @@
         "2026-11-29": 115578,
         "2026-11-30": 115638,
         "2026-12-01": 115713,
-        "2026-12-02": 115774
+        "2026-12-02": 115774,
+        "2026-12-03": 115825
       },
       "description_zh": "开源 Firebase 替代品，提供数据库、认证、存储等服务。",
       "description_en": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
@@ -878,34 +878,34 @@
       "date_added": "2026-05-07",
       "discussions": [
         {
-          "title": "Unable to revoke default pg_net privileges from anon/authenticated",
-          "url": "https://github.com/orgs/supabase/discussions/54490",
-          "created_at": "2026-12-02T19:24:08Z",
-          "author": "byzamei"
+          "title": "Supabase Free Storage: documented revocation bounds for Basic CDN",
+          "url": "https://github.com/orgs/supabase/discussions/54564",
+          "created_at": "2026-12-03T19:29:16Z",
+          "author": "norling-po"
         },
         {
-          "title": "Free Plan — can supabase_admin remove automatic CREATEROLE ADMIN membership on a custom NOLOGIN role?",
-          "url": "https://github.com/orgs/supabase/discussions/54489",
-          "created_at": "2026-12-02T18:58:08Z",
-          "author": "Gongyou123"
+          "title": "Building a Nationwide Affordable Housing Intelligence Platform (AHIP)",
+          "url": "https://github.com/orgs/supabase/discussions/54554",
+          "created_at": "2026-12-03T17:19:51Z",
+          "author": "arshoavedissian1989"
         },
         {
-          "title": "Expected session_user with Supabase shared Session Pooler?",
-          "url": "https://github.com/orgs/supabase/discussions/54482",
-          "created_at": "2026-12-02T16:31:59Z",
-          "author": "GeorgeObiora"
+          "title": "Supabase Storage: Versioning (Public Alpha)",
+          "url": "https://github.com/orgs/supabase/discussions/54551",
+          "created_at": "2026-12-03T16:38:29Z",
+          "author": "changelog-reporter"
         },
         {
-          "title": "Safe logical backup on Supabase Free without the existing postgres password – Temporary Access vs CLI login role",
-          "url": "https://github.com/orgs/supabase/discussions/54466",
-          "created_at": "2026-12-02T08:15:47Z",
-          "author": "peter2025ai"
+          "title": "Allow JWT Signing Keys to use ML-DSA for PQC",
+          "url": "https://github.com/orgs/supabase/discussions/54550",
+          "created_at": "2026-12-03T16:13:04Z",
+          "author": "loufin"
         },
         {
-          "title": "Can supautils.policy_grants authorize CREATE POLICY on storage.objects for the postgres role?",
-          "url": "https://github.com/orgs/supabase/discussions/54463",
-          "created_at": "2026-12-02T07:03:16Z",
-          "author": "acromediamail-blip"
+          "title": "Edge Function that turns any video or audio link into a transcript, saved to Postgres",
+          "url": "https://github.com/orgs/supabase/discussions/54542",
+          "created_at": "2026-12-03T15:02:08Z",
+          "author": "yyildiz"
         }
       ]
     },
@@ -915,11 +915,10 @@
       "slug": "openshot-qt",
       "category": "media-video",
       "github_url": "https://github.com/openshot/openshot-qt",
-      "stars": 6871,
+      "stars": 6876,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 6806,
         "2026-11-19": 6811,
         "2026-11-20": 6815,
         "2026-11-21": 6819,
@@ -933,7 +932,8 @@
         "2026-11-29": 6855,
         "2026-11-30": 6862,
         "2026-12-01": 6863,
-        "2026-12-02": 6871
+        "2026-12-02": 6871,
+        "2026-12-03": 6876
       },
       "description_zh": "OpenShot Video Editor 是一款屡获殊荣的免费开源视频编辑器，适用于 Linux、Mac 和 Windows，致力于向世界提供高质量的视频编辑和动画解决方案。",
       "description_en": "OpenShot Video Editor is an award-winning free and open-source video editor for Linux, Mac, and Windows, and is dedicated to delivering high quality video editing and animation solutions to the world.",
@@ -953,11 +953,10 @@
       "slug": "obs-studio",
       "category": "media-video",
       "github_url": "https://github.com/obsproject/obs-studio",
-      "stars": 80433,
+      "stars": 80471,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 79791,
         "2026-11-19": 79708,
         "2026-11-20": 79787,
         "2026-11-21": 79841,
@@ -971,7 +970,8 @@
         "2026-11-29": 80187,
         "2026-11-30": 80281,
         "2026-12-01": 80361,
-        "2026-12-02": 80433
+        "2026-12-02": 80433,
+        "2026-12-03": 80471
       },
       "description_zh": "OBS Studio - 用于直播和屏幕录制的免费开源软件",
       "description_en": "OBS Studio - Free and open source software for live streaming and screen recording",
@@ -1024,11 +1024,10 @@
       "slug": "sharex",
       "category": "system-utils",
       "github_url": "https://github.com/ShareX/ShareX",
-      "stars": 41610,
+      "stars": 41646,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 41125,
         "2026-11-19": 41150,
         "2026-11-20": 41231,
         "2026-11-21": 41272,
@@ -1042,7 +1041,8 @@
         "2026-11-29": 41481,
         "2026-11-30": 41524,
         "2026-12-01": 41562,
-        "2026-12-02": 41610
+        "2026-12-02": 41610,
+        "2026-12-03": 41646
       },
       "description_zh": "ShareX 是一款免费的开源应用程序，用户只需按一下键即可捕获或记录屏幕的任何区域。它还支持将图像、文本和各种文件类型上传到各种目的地。",
       "description_en": "ShareX is a free and open-source application that enables users to capture or record any area of their screen with a single keystroke. It also supports uploading images, text, and various file types to a wide range of destinations.",
@@ -1062,11 +1062,10 @@
       "slug": "gitea",
       "category": "dev-tools",
       "github_url": "https://github.com/go-gitea/gitea",
-      "stars": 59427,
+      "stars": 59448,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 59147,
         "2026-11-19": 59160,
         "2026-11-20": 59178,
         "2026-11-21": 59197,
@@ -1080,7 +1079,8 @@
         "2026-11-29": 59347,
         "2026-11-30": 59369,
         "2026-12-01": 59395,
-        "2026-12-02": 59427
+        "2026-12-02": 59427,
+        "2026-12-03": 59448
       },
       "description_zh": "喝杯茶吧！无痛自托管一体化软件开发服务，包括 Git 托管、代码审查、团队协作、包注册和 CI/CD",
       "description_en": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
@@ -1102,9 +1102,8 @@
       "github_url": "https://github.com/appsmithorg/appsmith",
       "stars": 41342,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 41268,
         "2026-11-19": 41277,
         "2026-11-20": 41280,
         "2026-11-21": 41284,
@@ -1118,7 +1117,8 @@
         "2026-11-29": 41321,
         "2026-11-30": 41325,
         "2026-12-01": 41332,
-        "2026-12-02": 41342
+        "2026-12-02": 41342,
+        "2026-12-03": 41342
       },
       "description_zh": "用于构建管理面板、内部工具和仪表板的平台。与超过 25 个数据库和任何 API 集成。",
       "description_en": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
@@ -1138,11 +1138,10 @@
       "slug": "syncthing",
       "category": "system-utils",
       "github_url": "https://github.com/syncthing/syncthing",
-      "stars": 91188,
+      "stars": 91241,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 90538,
         "2026-11-19": 90578,
         "2026-11-20": 90616,
         "2026-11-21": 90650,
@@ -1156,7 +1155,8 @@
         "2026-11-29": 90990,
         "2026-11-30": 91055,
         "2026-12-01": 91105,
-        "2026-12-02": 91188
+        "2026-12-02": 91188,
+        "2026-12-03": 91241
       },
       "description_zh": "Syncthing 是一款开源的 P2P 连续文件同步工具，无需中心服务器即可在多台电脑之间安全地同步文件，保护用户数据安全，是 Resilio Sync 和 Dropbox 的隐私优先替代方案。",
       "description_en": "[![Syncthing][14]][15] Goals Syncthing is a continuous file synchronization program . It synchronizes files between two or more computers. We strive to fulfill the goals below. The goals are listed in order of importance, the most important ones first. This is the summary version of the goal list - for more commentary, see the full [Goals document][13]. Syncthing should be: 1. Safe From Data Loss Protecting the user's data is paramount. We take every reasonable precaution to avoid corrupting the",
@@ -1176,11 +1176,10 @@
       "slug": "hoppscotch",
       "category": "dev-tools",
       "github_url": "https://github.com/hoppscotch/hoppscotch",
-      "stars": 81035,
+      "stars": 81036,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 80841,
         "2026-11-19": 80849,
         "2026-11-20": 80853,
         "2026-11-21": 80860,
@@ -1194,7 +1193,8 @@
         "2026-11-29": 81012,
         "2026-11-30": 81020,
         "2026-12-01": 81030,
-        "2026-12-02": 81035
+        "2026-12-02": 81035,
+        "2026-12-03": 81036
       },
       "description_zh": "开源 API 开发生态系统 • https://hoppscotch.io • 离线、本地和云 • Web、桌面和 CLI • Postman、Insomnia 的开源替代方案",
       "description_en": "Open-Source API Development Ecosystem • • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
@@ -1246,11 +1246,10 @@
       "slug": "localsend",
       "category": "system-utils",
       "github_url": "https://github.com/localsend/localsend",
-      "stars": 101935,
+      "stars": 102112,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 99496,
         "2026-11-19": 99671,
         "2026-11-20": 99834,
         "2026-11-21": 100011,
@@ -1264,7 +1263,8 @@
         "2026-11-29": 101362,
         "2026-11-30": 101521,
         "2026-12-01": 101753,
-        "2026-12-02": 101935
+        "2026-12-02": 101935,
+        "2026-12-03": 102112
       },
       "description_zh": "LocalSend 是一款开源的跨平台文件传输工具，支持在局域网内的多设备间快速共享文件和消息，无需互联网连接，是 AirDrop 的最佳开源替代方案。",
       "description_en": "An open-source cross-platform alternative to AirDrop",
@@ -1278,6 +1278,12 @@
       "featured": false,
       "date_added": "2026-05-08",
       "discussions": [
+        {
+          "title": "[Show & Tell] LocalReceive: A tiny, headless LocalSend receiver",
+          "url": "https://github.com/localsend/localsend/discussions/3810",
+          "created_at": "2026-12-03T13:17:09Z",
+          "author": "karlitos"
+        },
         {
           "title": "Adding Twi translation — how should a new language land?",
           "url": "https://github.com/localsend/localsend/discussions/3776",
@@ -1301,12 +1307,6 @@
           "url": "https://github.com/localsend/localsend/discussions/3671",
           "created_at": "2026-11-04T08:24:19Z",
           "author": "ckx000"
-        },
-        {
-          "title": "Sending files over the internet (WAN): in scope, and which approach?",
-          "url": "https://github.com/localsend/localsend/discussions/3655",
-          "created_at": "2026-10-30T11:06:23Z",
-          "author": "belevsky2015-hash"
         }
       ]
     },
@@ -1316,11 +1316,10 @@
       "slug": "jitsi-meet",
       "category": "office-productivity",
       "github_url": "https://github.com/jitsi/jitsi-meet",
-      "stars": 30341,
+      "stars": 30347,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 30253,
         "2026-11-19": 30257,
         "2026-11-20": 30275,
         "2026-11-21": 30274,
@@ -1334,7 +1333,8 @@
         "2026-11-29": 30318,
         "2026-11-30": 30329,
         "2026-12-01": 30334,
-        "2026-12-02": 30341
+        "2026-12-02": 30341,
+        "2026-12-03": 30347
       },
       "description_zh": "Jitsi Meet - 安全、简单且可扩展的视频会议，您可以将其用作独立应用程序或嵌入到您的 Web 应用程序中。",
       "description_en": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
@@ -1354,11 +1354,10 @@
       "slug": "analytics",
       "category": "dev-tools",
       "github_url": "https://github.com/plausible/analytics",
-      "stars": 29990,
+      "stars": 29998,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 29876,
         "2026-11-19": 29885,
         "2026-11-20": 29895,
         "2026-11-21": 29900,
@@ -1372,7 +1371,8 @@
         "2026-11-29": 29965,
         "2026-11-30": 29972,
         "2026-12-01": 29981,
-        "2026-12-02": 29990
+        "2026-12-02": 29990,
+        "2026-12-03": 29998
       },
       "description_zh": "轻量开源网站统计，不追踪隐私，无需 Cookie 同意横幅。",
       "description_en": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
@@ -1424,11 +1424,10 @@
       "slug": "logseq",
       "category": "office-productivity",
       "github_url": "https://github.com/logseq/logseq",
-      "stars": 45779,
+      "stars": 45782,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 45639,
         "2026-11-19": 45657,
         "2026-11-20": 45673,
         "2026-11-21": 45681,
@@ -1442,7 +1441,8 @@
         "2026-11-29": 45743,
         "2026-11-30": 45760,
         "2026-12-01": 45769,
-        "2026-12-02": 45779
+        "2026-12-02": 45779,
+        "2026-12-03": 45782
       },
       "description_zh": "一个隐私第一的开源知识管理和协作平台。下载链接：路线图：ggEV",
       "description_en": "A privacy-first, open-source platform for knowledge management and collaboration. Download link: roadmap: ggEV",
@@ -1494,11 +1494,10 @@
       "slug": "metabase",
       "category": "dev-tools",
       "github_url": "https://github.com/metabase/metabase",
-      "stars": 50768,
+      "stars": 50784,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 50389,
         "2026-11-19": 50412,
         "2026-11-20": 50438,
         "2026-11-21": 50457,
@@ -1512,7 +1511,8 @@
         "2026-11-29": 50656,
         "2026-11-30": 50670,
         "2026-12-01": 50730,
-        "2026-12-02": 50768
+        "2026-12-02": 50768,
+        "2026-12-03": 50784
       },
       "description_zh": "简单开源的数据查询与可视化平台，无需编写 SQL 即可分析。",
       "description_en": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar chart:",
@@ -1532,11 +1532,10 @@
       "slug": "llama-cpp",
       "category": "ai-agent",
       "github_url": "https://github.com/ggerganov/llama.cpp",
-      "stars": 137040,
+      "stars": 137163,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 135695,
         "2026-11-19": 135633,
         "2026-11-20": 135786,
         "2026-11-21": 135884,
@@ -1550,7 +1549,8 @@
         "2026-11-29": 136530,
         "2026-11-30": 136677,
         "2026-12-01": 136888,
-        "2026-12-02": 137040
+        "2026-12-02": 137040,
+        "2026-12-03": 137163
       },
       "description_zh": "C++ 实现的高性能 LLM 推理引擎，支持在消费级硬件上运行大模型。",
       "description_en": "llama.cpp LLM inference in C/C++ v1.0.0 / ggml / ops / maintainer PRs%20sort%3Aupdated-desc) / dev stats / lib llama API / llama-server REST API Description The main goal of llama.cpp is to enable LLM (and MLLM) inference with minimal setup and state-of-the-art performance on a wide range of hardware - locally and in the cloud. The llama.cpp project is built on top of the ggml library. Quick start A few options to get llama.cpp installed on your machine: bash curl curl -LsSf sh powershell irm ie",
@@ -1565,34 +1565,34 @@
       "date_added": "2026-05-08",
       "discussions": [
         {
-          "title": "Local coding-model trial proposal: H0/Rust patch selection with Qwen 3B on Vulkan",
-          "url": "https://github.com/ggml-org/llama.cpp/discussions/33551",
-          "created_at": "2026-12-02T16:45:51Z",
-          "author": "h0lang"
+          "title": "virtgpu-container: GPU in containers on macOS (0.98x native speed for text generation)",
+          "url": "https://github.com/ggml-org/llama.cpp/discussions/33642",
+          "created_at": "2026-12-03T22:20:50Z",
+          "author": "ogukei"
         },
         {
-          "title": "RFC: Adding a clean-room ggml-edgetpu backend for Google Tensor EdgeTPU",
-          "url": "https://github.com/ggml-org/llama.cpp/discussions/33550",
-          "created_at": "2026-12-02T16:42:00Z",
-          "author": "saariuslystoned"
+          "title": "inkling2mini performance vs qwen36-35b",
+          "url": "https://github.com/ggml-org/llama.cpp/discussions/33628",
+          "created_at": "2026-12-03T19:17:15Z",
+          "author": "TheLeastMost"
         },
         {
-          "title": "Measured memory of llama.cpp b11889 on Arc B60 (Vulkan) and CPU: hybrid KV cache, CPU_REPACK with mmap, WSL2 vs native",
-          "url": "https://github.com/ggml-org/llama.cpp/discussions/33531",
-          "created_at": "2026-12-02T13:41:01Z",
-          "author": "Ton-Llop"
+          "title": "RX 590 GME (8GB Polaris) + 4-core DDR4-2667 running Qwen3.6-35B-A3B at 24.87 tok/s (llama.cpp Vulkan + expert cache + MIX2/MIX3 + MTP)",
+          "url": "https://github.com/ggml-org/llama.cpp/discussions/33610",
+          "created_at": "2026-12-03T12:34:26Z",
+          "author": "hp6590728-beep"
         },
         {
-          "title": "CPU support for MinimaLabs KLM-1.6-Chat on low-memory laptops",
-          "url": "https://github.com/ggml-org/llama.cpp/discussions/33524",
-          "created_at": "2026-12-02T12:25:09Z",
-          "author": "Vect0rM"
+          "title": "Support Granite Docling V2 2B",
+          "url": "https://github.com/ggml-org/llama.cpp/discussions/33591",
+          "created_at": "2026-12-03T08:12:42Z",
+          "author": "MohammadAminDHM"
         },
         {
-          "title": "Dedicate next release of llama.cpp for Philip",
-          "url": "https://github.com/ggml-org/llama.cpp/discussions/33506",
-          "created_at": "2026-12-02T04:38:35Z",
-          "author": "am17an"
+          "title": "Running Gemma 4 26B on a Quadro M4000 (8GB) and AMD FX-8300 for practical agentic AI",
+          "url": "https://github.com/ggml-org/llama.cpp/discussions/33571",
+          "created_at": "2026-12-02T23:26:35Z",
+          "author": "nickd92"
         }
       ]
     },
@@ -1602,11 +1602,10 @@
       "slug": "tor",
       "category": "security-privacy",
       "github_url": "https://github.com/torproject/tor",
-      "stars": 5159,
+      "stars": 5162,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 5137,
         "2026-11-19": 5140,
         "2026-11-20": 5144,
         "2026-11-21": 5146,
@@ -1620,7 +1619,8 @@
         "2026-11-29": 5156,
         "2026-11-30": 5156,
         "2026-12-01": 5158,
-        "2026-12-02": 5159
+        "2026-12-02": 5159,
+        "2026-12-03": 5162
       },
       "description_zh": "非官方 git repo -- 在 https://gitlab.torproject.org/ 上报告错误/问题/拉取请求 --",
       "description_en": "unofficial git repo -- report bugs/issues/pull requests on --",
@@ -1640,11 +1640,10 @@
       "slug": "duplicati",
       "category": "system-utils",
       "github_url": "https://github.com/duplicati/duplicati",
-      "stars": 15236,
+      "stars": 15243,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 15218,
         "2026-11-19": 15218,
         "2026-11-20": 15218,
         "2026-11-21": 15219,
@@ -1658,7 +1657,8 @@
         "2026-11-29": 15234,
         "2026-11-30": 15233,
         "2026-12-01": 15233,
-        "2026-12-02": 15236
+        "2026-12-02": 15236,
+        "2026-12-03": 15243
       },
       "description_zh": "Duplicati English 中文 日本语 在云存储服务上存储安全加密的备份！ Duplicati 是一款免费的开源备份客户端，可在云存储服务和远程文件服务器上安全地存储加密、增量和压缩备份。它支持：Amazon S3、IDrive e2、Backblaze (B2)、Box、Dropbox、FTP、Google Cloud 和 Drive、MEGA、Microsoft Azure 和 OneDrive、Rackspace 云文件、OpenStack 存储 (Swift)、Storj DCS、SSH (SFTP)、WebDAV、腾讯云对象存储 该项目在社区中拥有极高的人气，是同类替代方案中的佼佼者。",
       "description_en": "Duplicati English 中文 日本語 Store securely encrypted backups on cloud storage services! Duplicati is a free, open-source backup client that securely stores encrypted, incremental, and compressed backups on cloud storage services and remote file servers. It supports: &nbsp;&nbsp; Amazon S3, IDrive e2, Backblaze (B2), Box, Dropbox, FTP, Google Cloud and Drive, MEGA, Microsoft Azure and OneDrive, Rackspace Cloud Files, OpenStack Storage (Swift), Storj DCS, SSH (SFTP), WebDAV, Tencent Cloud Object Stor",
@@ -1678,11 +1678,10 @@
       "slug": "mattermost",
       "category": "office-productivity",
       "github_url": "https://github.com/mattermost/mattermost",
-      "stars": 39779,
+      "stars": 39787,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 39641,
         "2026-11-19": 39648,
         "2026-11-20": 39677,
         "2026-11-21": 39683,
@@ -1696,7 +1695,8 @@
         "2026-11-29": 39736,
         "2026-11-30": 39743,
         "2026-12-01": 39757,
-        "2026-12-02": 39779
+        "2026-12-02": 39779,
+        "2026-12-03": 39787
       },
       "description_zh": "Mattermost 是一个开源平台，用于在整个软件开发生命周期中进行安全协作。",
       "description_en": "Mattermost is an open source platform for secure collaboration across the entire software development lifecycle..",
@@ -1716,11 +1716,10 @@
       "slug": "dbeaver",
       "category": "dev-tools",
       "github_url": "https://github.com/dbeaver/dbeaver",
-      "stars": 52605,
+      "stars": 52617,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 52464,
         "2026-11-19": 52480,
         "2026-11-20": 52487,
         "2026-11-21": 52500,
@@ -1734,7 +1733,8 @@
         "2026-11-29": 52567,
         "2026-11-30": 52576,
         "2026-12-01": 52590,
-        "2026-12-02": 52605
+        "2026-12-02": 52605,
+        "2026-12-03": 52617
       },
       "description_zh": "万能开源数据库管理工具，支持所有主流关系型和非关系型数据库。",
       "description_en": "DBeaver Free multi-platform database tool for developers, SQL programmers, database administrators and analysts. Has a lot of features including schema editor, SQL editor, data editor, AI chat, ER diagrams, data export/import/migration, SQL execution plans, database administration tools, database dashboards, Spatial data viewer, proxy and SSH tunnelling, custom database drivers editor, etc. Out of the box supports 350+ database drivers . Supports any database which has JDBC or ODBC driver (basic",
@@ -1786,11 +1786,10 @@
       "slug": "cal-com",
       "category": "office-productivity",
       "github_url": "https://github.com/calcom/cal.com",
-      "stars": 50552,
+      "stars": 50575,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 50151,
         "2026-11-19": 50191,
         "2026-11-20": 50240,
         "2026-11-21": 50270,
@@ -1804,7 +1803,8 @@
         "2026-11-29": 50464,
         "2026-11-30": 50497,
         "2026-12-01": 50516,
-        "2026-12-02": 50552
+        "2026-12-02": 50552,
+        "2026-12-03": 50575
       },
       "description_zh": "[!警告] 使用风险需您自担。 Cal.diy 是 Cal.com 的开源社区版本，适用于想要自行托管自己的 Cal.diy 实例的用户。强烈建议用于个人非生产用途。请仔细检查所有安装和配置步骤。自托管需要服务器管理、数据库管理和保护敏感数据的高级知识。仅当您对这些责任感到满意时才继续。 [!TIP] 对于任何商业",
       "description_en": "Scheduling infrastructure for absolutely everyone.",
@@ -1824,11 +1824,10 @@
       "slug": "veracrypt",
       "category": "security-privacy",
       "github_url": "https://github.com/veracrypt/VeraCrypt",
-      "stars": 12259,
+      "stars": 12268,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 12158,
         "2026-11-19": 12161,
         "2026-11-20": 12164,
         "2026-11-21": 12170,
@@ -1842,7 +1841,8 @@
         "2026-11-29": 12232,
         "2026-11-30": 12239,
         "2026-12-01": 12249,
-        "2026-12-02": 12259
+        "2026-12-02": 12259,
+        "2026-12-03": 12268
       },
       "description_zh": "该档案包含 VeraCrypt 的源代码。它基于原始 TrueCrypt 7.1a，并进行了安全性增强和修改。重要事项 仅当您接受并同意此存档中包含的“License.txt”文件中包含的许可条款时，您才可以使用此存档中包含的源代码。请注意，例如，许可证规定派生作品不得称为“TrueCrypt”或“VeraCrypt”。 Contents I. Windows II。 Linux 和 Mac OS X III。 FreeBSD IV。时间",
       "description_en": "Disk encryption with strong security based on TrueCrypt",
@@ -1862,11 +1862,10 @@
       "slug": "server",
       "category": "office-productivity",
       "github_url": "https://github.com/nextcloud/server",
-      "stars": 37708,
+      "stars": 37719,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 37549,
         "2026-11-19": 37554,
         "2026-11-20": 37573,
         "2026-11-21": 37587,
@@ -1880,7 +1879,8 @@
         "2026-11-29": 37670,
         "2026-11-30": 37689,
         "2026-12-01": 37693,
-        "2026-12-02": 37708
+        "2026-12-02": 37708,
+        "2026-12-03": 37719
       },
       "description_zh": "Nextcloud 服务器 ☁ 所有数据的安全之家。为什么这这么棒？ 🤩 📁 访问您的数据您可以将文件、联系人、日历等存储在您选择的服务器上。 🔄 同步您的数据 您可以在设备之间保持文件、联系人、日历等内容的同步。 🙌 共享您的数据……让其他人访问您希望他们查看或协作的内容。 🚀 可扩展数百个应用程序...例如日历、联系人、邮件、视频聊天以及您可以在 o 中找到的所有应用程序",
       "description_en": "☁️ Nextcloud server, a safe home for all your data",
@@ -1901,11 +1901,10 @@
       "slug": "freecad",
       "category": "design-tools",
       "github_url": "https://github.com/FreeCAD/FreeCAD",
-      "stars": 35982,
+      "stars": 36028,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 35561,
         "2026-11-19": 35596,
         "2026-11-20": 35624,
         "2026-11-21": 35654,
@@ -1919,7 +1918,8 @@
         "2026-11-29": 35863,
         "2026-11-30": 35884,
         "2026-12-01": 35940,
-        "2026-12-02": 35982
+        "2026-12-02": 35982,
+        "2026-12-03": 36028
       },
       "description_zh": "FreeCAD 的官方源代码，一个免费的开源多平台 3D 参数化建模器。",
       "description_en": "Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.",
@@ -1971,11 +1971,10 @@
       "slug": "scribus",
       "category": "design-tools",
       "github_url": "https://github.com/scribusproject/scribus",
-      "stars": 661,
+      "stars": 662,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 657,
         "2026-11-19": 657,
         "2026-11-20": 657,
         "2026-11-21": 657,
@@ -1989,7 +1988,8 @@
         "2026-11-29": 659,
         "2026-11-30": 661,
         "2026-12-01": 661,
-        "2026-12-02": 661
+        "2026-12-02": 661,
+        "2026-12-03": 662
       },
       "description_zh": "Scribus SVN 官方社区镜像 svn://scribus.net。请将 PR 和 Bug 提交至 . 作为较新的开源替代品，它在特定场景下已展现出不错的实用性。",
       "description_en": "Community mirror of the official Scribus SVN svn://scribus.net. Please submit PRs & Bugs to .",
@@ -2009,11 +2009,10 @@
       "slug": "clients",
       "category": "security-privacy",
       "github_url": "https://github.com/bitwarden/clients",
-      "stars": 14366,
+      "stars": 14369,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 14259,
         "2026-11-19": 14268,
         "2026-11-20": 14276,
         "2026-11-21": 14292,
@@ -2027,7 +2026,8 @@
         "2026-11-29": 14350,
         "2026-11-30": 14358,
         "2026-12-01": 14360,
-        "2026-12-02": 14366
+        "2026-12-02": 14366,
+        "2026-12-03": 14369
       },
       "description_zh": "Bitwarden 客户端应用程序 该存储库包含除移动应用程序（iOS android）之外的所有 Bitwarden 客户端应用程序。请参阅贡献文档的客户端部分，了解构建说明、推荐工具、代码风格提示以及许多其他帮助您入门的重要信息。相关项目： - bitwarden/server：核心基础设施后端（API、数据库、Docker 等）。 - bitwarden/ios：Bitwarden iOS 密码管理器和身份验证器应用程序。 - 位向",
       "description_en": "Bitwarden client apps (web, browser extension, desktop, and cli).",
@@ -2080,11 +2080,10 @@
       "slug": "darktable",
       "category": "design-tools",
       "github_url": "https://github.com/darktable-org/darktable",
-      "stars": 13551,
+      "stars": 13556,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 13470,
         "2026-11-19": 13475,
         "2026-11-20": 13477,
         "2026-11-21": 13480,
@@ -2098,7 +2097,8 @@
         "2026-11-29": 13525,
         "2026-11-30": 13533,
         "2026-12-01": 13540,
-        "2026-12-02": 13551
+        "2026-12-02": 13551,
+        "2026-12-03": 13556
       },
       "description_zh": "开源摄影后期处理软件，支持 RAW 格式编辑和非破坏性处理。",
       "description_en": "darktable is an open source photography workflow application and raw developer",
@@ -2150,11 +2150,10 @@
       "slug": "musescore",
       "category": "media-video",
       "github_url": "https://github.com/musescore/MuseScore",
-      "stars": 15518,
+      "stars": 15524,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 15438,
         "2026-11-19": 15448,
         "2026-11-20": 15454,
         "2026-11-21": 15460,
@@ -2168,7 +2167,8 @@
         "2026-11-29": 15505,
         "2026-11-30": 15510,
         "2026-12-01": 15515,
-        "2026-12-02": 15518
+        "2026-12-02": 15518,
+        "2026-12-03": 15524
       },
       "description_zh": "MuseScore 是一款开源免费的乐谱软件。如需支持、贡献、错误报告，请访问 MuseScore.org。分叉并发出拉取请求！",
       "description_en": "MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests!",
@@ -2220,11 +2220,10 @@
       "slug": "cryptomator",
       "category": "security-privacy",
       "github_url": "https://github.com/cryptomator/cryptomator",
-      "stars": 16638,
+      "stars": 16646,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 16529,
         "2026-11-19": 16538,
         "2026-11-20": 16548,
         "2026-11-21": 16553,
@@ -2238,7 +2237,8 @@
         "2026-11-29": 16620,
         "2026-11-30": 16627,
         "2026-12-01": 16633,
-        "2026-12-02": 16638
+        "2026-12-02": 16638,
+        "2026-12-03": 16646
       },
       "description_zh": "适用于 Windows、macOS 和 Linux 的 Cryptomator：为您的云存储提供安全的客户端加密，确保隐私和对数据的控制。",
       "description_en": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
@@ -2290,11 +2290,10 @@
       "slug": "blender",
       "category": "media-video",
       "github_url": "https://github.com/blender/blender",
-      "stars": 22941,
+      "stars": 22995,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 22161,
         "2026-11-19": 22203,
         "2026-11-20": 22248,
         "2026-11-21": 22288,
@@ -2308,7 +2307,8 @@
         "2026-11-29": 22740,
         "2026-11-30": 22837,
         "2026-12-01": 22869,
-        "2026-12-02": 22941
+        "2026-12-02": 22941,
+        "2026-12-03": 22995
       },
       "description_zh": "专业级开源 3D 创作套件，支持建模、渲染、动画、合成全流程。",
       "description_en": "[!IMPORTANT] Cloning from this GitHub mirror may cause Git LFS errors. To avoid this, use GIT LFS SKIP SMUDGE=1 when doing your initial clone. See the documentation for full instructions. Blender Blender is the free and open source 3D creation suite. It supports the entirety of the 3D pipeline—modeling, rigging, animation, simulation, rendering, compositing, motion tracking and video editing. Project Pages - Main Website - Reference Manual - User Community Development - Build Instructions - Code",
@@ -2329,11 +2329,10 @@
       "slug": "ventoy",
       "category": "system-utils",
       "github_url": "https://github.com/ventoy/Ventoy",
-      "stars": 81393,
+      "stars": 81442,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 81072,
         "2026-11-19": 80952,
         "2026-11-20": 81003,
         "2026-11-21": 81022,
@@ -2347,7 +2346,8 @@
         "2026-11-29": 81180,
         "2026-11-30": 81243,
         "2026-12-01": 81317,
-        "2026-12-02": 81393
+        "2026-12-02": 81393,
+        "2026-12-03": 81442
       },
       "description_zh": "新一代多系统启动盘制作工具，直接复制 iso 文件即可启动。",
       "description_en": "Ventoy Ventoy is an open source tool to create bootable USB drive for ISO/WIM/IMG/VHD(x)/EFI files. With Ventoy, you don't need to format the disk over and over, just copy the image files to the USB drive and boot them. You can copy many image files at a time and Ventoy will give you a boot menu to select them. You can also browse ISO/WIM/IMG/VHD(x)/EFI files in local disk and boot them. x86 Legacy BIOS, IA32 UEFI, x86 64 UEFI, ARM64 UEFI and MIPS64EL UEFI are supported in the same way. Both MBR",
@@ -2399,11 +2399,10 @@
       "slug": "inkscape",
       "category": "design-tools",
       "github_url": "https://github.com/inkscape/inkscape",
-      "stars": 4175,
+      "stars": 4179,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 4133,
         "2026-11-19": 4132,
         "2026-11-20": 4134,
         "2026-11-21": 4137,
@@ -2417,7 +2416,8 @@
         "2026-11-29": 4170,
         "2026-11-30": 4170,
         "2026-12-01": 4171,
-        "2026-12-02": 4175
+        "2026-12-02": 4175,
+        "2026-12-03": 4179
       },
       "description_zh": "项目网站： - 代码库： - 自由绘制。 🖌",
       "description_en": "Project Website: - Code Repository: - Draw freely. 🖌",
@@ -2438,11 +2438,10 @@
       "slug": "open-interpreter",
       "category": "ai-agent",
       "github_url": "https://github.com/OpenInterpreter/open-interpreter",
-      "stars": 69017,
+      "stars": 69020,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 68904,
         "2026-11-19": 68914,
         "2026-11-20": 68919,
         "2026-11-21": 68923,
@@ -2456,7 +2455,8 @@
         "2026-11-29": 68996,
         "2026-11-30": 69001,
         "2026-12-01": 69015,
-        "2026-12-02": 69017
+        "2026-12-02": 69017,
+        "2026-12-03": 69020
       },
       "description_zh": "● Open Interpreter 尽早访问桌面应用程序 ‎ ‎ ‎ ‎ 文档 Open Interpreter 允许法学硕士在本地运行代码（Python、Javascript、Shell 等）。您可以在安装后运行 $terpreter，通过终端中类似 ChatGPT 的界面与 Open Interpreter 聊天。这为您的计算机的通用功能提供了一个自然语言界面： - 创建和编辑照片、视频、PDF 等。 - 控制 Chrome 浏览器执行研究 - 绘图、清理和分析",
       "description_en": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
@@ -2508,11 +2508,10 @@
       "slug": "pocketbase",
       "category": "dev-tools",
       "github_url": "https://github.com/pocketbase/pocketbase",
-      "stars": 61634,
+      "stars": 61629,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 61583,
         "2026-11-19": 61581,
         "2026-11-20": 61578,
         "2026-11-21": 61577,
@@ -2526,7 +2525,8 @@
         "2026-11-29": 61600,
         "2026-11-30": 61600,
         "2026-12-01": 61611,
-        "2026-12-02": 61634
+        "2026-12-02": 61634,
+        "2026-12-03": 61629
       },
       "description_zh": "PocketBase 是一个开源 Go 后端，包括： - 具有实时订阅的嵌入式数据库 ( SQLite ) - 内置文件和用户管理 - 方便的管理仪表板 UI - 和简单的 REST-ish API 有关文档和示例，请访问 https://pocketbase.io/docs。 [!警告] 请记住，PocketBase 仍在积极开发中，因此在达到 v1.0.0 之前不能保证完全向后兼容性。 API SDK 客户端 与 API SDK 交互的最简单方式",
       "description_en": "⚠️ The repo has moved to PocketBase is an open source Go backend that includes: - embedded database ( SQLite ) with realtime subscriptions - built-in files and users management - convenient Admin dashboard UI - and simple REST-ish API For documentation and examples, please visit [!WARNING] Please keep in mind that PocketBase is still under active development and therefore full backward compatibility is not guaranteed before reaching v1.0.0. API SDK clients The easiest way to interact with the Po",
@@ -2578,11 +2578,10 @@
       "slug": "excalidraw",
       "category": "design-tools",
       "github_url": "https://github.com/excalidraw/excalidraw",
-      "stars": 136769,
+      "stars": 136861,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 135891,
         "2026-11-19": 135933,
         "2026-11-20": 135994,
         "2026-11-21": 136031,
@@ -2596,7 +2595,8 @@
         "2026-11-29": 136471,
         "2026-11-30": 136568,
         "2026-12-01": 136674,
-        "2026-12-02": 136769
+        "2026-12-02": 136769,
+        "2026-12-03": 136861
       },
       "description_zh": "Excalidraw 编辑器博客文档 Excalidraw+ 开源虚拟手绘风格白板。协作和端到端加密。创建漂亮的手绘图、线框图或任何您喜欢的内容。功能 Excalidraw 编辑器（npm 软件包）支持： - 💯 免费且开源。 - 🎨 无限的、基于画布的白板。 - ✍️手绘风格。 - 🌓 深色模式。 - 🏗️ 可定制。 - 📷 图像支持。 - 😀 形状库支持。 - 🌐 本地化",
       "description_en": "Virtual whiteboard for sketching hand-drawn like diagrams",
@@ -2648,11 +2648,10 @@
       "slug": "penpot",
       "category": "design-tools",
       "github_url": "https://github.com/penpot/penpot",
-      "stars": 63082,
+      "stars": 63125,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 62489,
         "2026-11-19": 62539,
         "2026-11-20": 62562,
         "2026-11-21": 62591,
@@ -2666,7 +2665,8 @@
         "2026-11-29": 62873,
         "2026-11-30": 62923,
         "2026-12-01": 63029,
-        "2026-12-02": 63082
+        "2026-12-02": 63082,
+        "2026-12-03": 63125
       },
       "description_zh": "[uri 许可证]：https://www.mozilla.org/en-US/MPL/2.0 [uri 许可证图片]：https://img.shields.io/badge/MPL-2.0-blue.svg 网站 • 用户指南 • 学习中心 • 社区 Youtube • Peertube • Linkedin • Instagram • Mastodon • Bluesky • X Penpot 视频 Penpot 是面向大规模构建数字产品的团队的开源设计平台。 Penpot 的主要优势在于让您完全掌控自己的设计基础设施。它基于开源构建并专为自托管而设计，使团队能够共同协作",
       "description_en": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
@@ -2718,11 +2718,10 @@
       "slug": "keepassxc",
       "category": "security-privacy",
       "github_url": "https://github.com/keepassxreboot/keepassxc",
-      "stars": 30333,
+      "stars": 30361,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 30041,
         "2026-11-19": 30055,
         "2026-11-20": 30067,
         "2026-11-21": 30081,
@@ -2736,7 +2735,8 @@
         "2026-11-29": 30260,
         "2026-11-30": 30279,
         "2026-12-01": 30305,
-        "2026-12-02": 30333
+        "2026-12-02": 30333,
+        "2026-12-03": 30361
       },
       "description_zh": "KeePassXC 是 Windows 应用程序“KeePass Password Safe”的跨平台社区驱动端口。 凭借出色的功能和完善的文档，这个项目在同类替代品中脱颖而出。",
       "description_en": "KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.",
@@ -2789,11 +2789,10 @@
       "slug": "wazuh",
       "category": "security-privacy",
       "github_url": "https://github.com/wazuh/wazuh",
-      "stars": 18028,
+      "stars": 18049,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 17800,
         "2026-11-19": 17821,
         "2026-11-20": 17832,
         "2026-11-21": 17845,
@@ -2807,7 +2806,8 @@
         "2026-11-29": 17948,
         "2026-11-30": 17982,
         "2026-12-01": 18008,
-        "2026-12-02": 18028
+        "2026-12-02": 18028,
+        "2026-12-03": 18049
       },
       "description_zh": "Wazuh - 开源安全平台。针对端点和云工作负载的统一 XDR 和 SIEM 保护。",
       "description_en": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
@@ -2861,9 +2861,8 @@
       "github_url": "https://github.com/kdenlive/kdenlive",
       "stars": 1,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 1,
         "2026-11-19": 1,
         "2026-11-20": 1,
         "2026-11-21": 1,
@@ -2877,7 +2876,8 @@
         "2026-11-29": 1,
         "2026-11-30": 1,
         "2026-12-01": 1,
-        "2026-12-02": 1
+        "2026-12-02": 1,
+        "2026-12-03": 1
       },
       "description_zh": "Hi there 👋 该项目是一个新兴的开源替代方案，具有独特的功能定位，值得一试。",
       "description_en": "Hi there 👋",
@@ -2898,11 +2898,10 @@
       "slug": "grafana",
       "category": "dev-tools",
       "github_url": "https://github.com/grafana/grafana",
-      "stars": 78418,
+      "stars": 78449,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 77977,
         "2026-11-19": 77986,
         "2026-11-20": 78006,
         "2026-11-21": 78021,
@@ -2916,7 +2915,8 @@
         "2026-11-29": 78292,
         "2026-11-30": 78343,
         "2026-12-01": 78373,
-        "2026-12-02": 78418
+        "2026-12-02": 78418,
+        "2026-12-03": 78449
       },
       "description_zh": "开放且可组合的可观测性和数据可视化平台。可视化来自 Prometheus、Loki、Elasticsearch、InfluxDB、Postgres 等多个来源的指标、日志和跟踪。",
       "description_en": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
@@ -2968,11 +2968,10 @@
       "slug": "dify",
       "category": "ai-agent",
       "github_url": "https://github.com/langgenius/dify",
-      "stars": 162301,
+      "stars": 162379,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 161388,
         "2026-11-19": 161464,
         "2026-11-20": 161542,
         "2026-11-21": 161594,
@@ -2986,7 +2985,8 @@
         "2026-11-29": 162074,
         "2026-11-30": 162130,
         "2026-12-01": 162224,
-        "2026-12-02": 162301
+        "2026-12-02": 162301,
+        "2026-12-03": 162379
       },
       "description_zh": "开源的 LLM 应用开发平台，融合了后端即服务和 LLMOps 理念。",
       "description_en": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
@@ -3000,6 +3000,12 @@
       "featured": false,
       "date_added": "2026-05-11",
       "discussions": [
+        {
+          "title": "License confirmation request: self-hosted Community, single workspace, business tenants served via Service API",
+          "url": "https://github.com/langgenius/dify/discussions/47699",
+          "created_at": "2026-12-03T03:39:57Z",
+          "author": "goodw3803-cmd"
+        },
         {
           "title": "[Refactor/Chore] Evaluate a Docker cache pilot for Dify web on GitHub-hosted runners",
           "url": "https://github.com/langgenius/dify/discussions/47659",
@@ -3023,12 +3029,6 @@
           "url": "https://github.com/langgenius/dify/discussions/47422",
           "created_at": "2026-11-29T00:32:48Z",
           "author": "Tomsabay"
-        },
-        {
-          "title": "OpenAI-API-compatible provider in Dify: the two fields people get wrong",
-          "url": "https://github.com/langgenius/dify/discussions/47416",
-          "created_at": "2026-11-28T14:23:15Z",
-          "author": "zhaoxinxin463169493-sketch"
         }
       ]
     },
@@ -3038,11 +3038,10 @@
       "slug": "immich",
       "category": "media-video",
       "github_url": "https://github.com/immich-app/immich",
-      "stars": 120724,
+      "stars": 120806,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 119501,
         "2026-11-19": 119593,
         "2026-11-20": 119684,
         "2026-11-21": 119745,
@@ -3056,7 +3055,8 @@
         "2026-11-29": 120385,
         "2026-11-30": 120515,
         "2026-12-01": 120598,
-        "2026-12-02": 120724
+        "2026-12-02": 120724,
+        "2026-12-03": 120806
       },
       "description_zh": "自建照片和视频管理方案，支持自动备份、AI 人脸识别等功能。",
       "description_en": "High performance self-hosted photo and video management solution.",
@@ -3071,34 +3071,34 @@
       "date_added": "2026-05-11",
       "discussions": [
         {
-          "title": "[Feature] Remove local copies of an entire Immich album on Android",
-          "url": "https://github.com/immich-app/immich/discussions/33821",
-          "created_at": "2026-12-02T19:52:25Z",
-          "author": "littlecebra"
+          "title": "[Feature] Non-admin completion signal for asset metadata processing",
+          "url": "https://github.com/immich-app/immich/discussions/33835",
+          "created_at": "2026-12-03T18:58:23Z",
+          "author": "luddinho"
         },
         {
-          "title": "[Feature] Audio transcription for videos, pluggable",
-          "url": "https://github.com/immich-app/immich/discussions/33818",
-          "created_at": "2026-12-02T17:07:44Z",
-          "author": "dynamodan"
+          "title": "Android App language not saving",
+          "url": "https://github.com/immich-app/immich/discussions/33833",
+          "created_at": "2026-12-03T16:59:53Z",
+          "author": "djbenny07"
         },
         {
-          "title": "[Feature]  ShowMore Album name on sidebar",
-          "url": "https://github.com/immich-app/immich/discussions/33812",
-          "created_at": "2026-12-02T05:34:50Z",
-          "author": "keeyen88"
+          "title": "[Feature] User switching",
+          "url": "https://github.com/immich-app/immich/discussions/33829",
+          "created_at": "2026-12-03T11:56:15Z",
+          "author": "joaocnat"
         },
         {
-          "title": "[Feature] Desktop web video playback controls (hotkeys to skip forward/backwards +5 seconds)",
-          "url": "https://github.com/immich-app/immich/discussions/33784",
-          "created_at": "2026-11-30T22:15:26Z",
-          "author": "austinbaccus"
+          "title": "[Feature] Standards-based XMP keyword read/write interoperability (dc:subject and lr:hierarchicalSubject)",
+          "url": "https://github.com/immich-app/immich/discussions/33827",
+          "created_at": "2026-12-03T09:08:12Z",
+          "author": "5TDg9"
         },
         {
-          "title": "[Feature] Enable filtering by Tag or Uploader in Albums",
-          "url": "https://github.com/immich-app/immich/discussions/33774",
-          "created_at": "2026-11-30T16:58:42Z",
-          "author": "eberhage"
+          "title": "[Feature] [QoL] For adding to albums, I should be able to choose multiple albums on mobile",
+          "url": "https://github.com/immich-app/immich/discussions/33823",
+          "created_at": "2026-12-03T03:22:00Z",
+          "author": "driftywinds"
         }
       ]
     },
@@ -3108,11 +3108,10 @@
       "slug": "tooljet",
       "category": "dev-tools",
       "github_url": "https://github.com/ToolJet/ToolJet",
-      "stars": 41348,
+      "stars": 41349,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 41247,
         "2026-11-19": 41255,
         "2026-11-20": 41265,
         "2026-11-21": 41268,
@@ -3126,7 +3125,8 @@
         "2026-11-29": 41323,
         "2026-11-30": 41330,
         "2026-12-01": 41335,
-        "2026-12-02": 41348
+        "2026-12-02": 41348,
+        "2026-12-03": 41349
       },
       "description_zh": "ToolJet 是 ToolJet AI 的开源基础 - ToolJet AI 是用于构建内部工具、仪表板、业务应用程序、工作流程和 AI 代理的企业应用程序生成平台 🚀",
       "description_en": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
@@ -3178,11 +3178,10 @@
       "slug": "files",
       "category": "system-utils",
       "github_url": "https://github.com/files-community/Files",
-      "stars": 46943,
+      "stars": 46960,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 46700,
         "2026-11-19": 46710,
         "2026-11-20": 46717,
         "2026-11-21": 46736,
@@ -3196,7 +3195,8 @@
         "2026-11-29": 46866,
         "2026-11-30": 46889,
         "2026-12-01": 46928,
-        "2026-12-02": 46943
+        "2026-12-02": 46943,
+        "2026-12-03": 46960
       },
       "description_zh": "Files 是一个现代文件管理器，可以帮助用户组织他们的文件和文件夹。我们文件的使命是为 Windows 构建最好的文件管理器，我们很自豪能够公开构建它，以便每个人都可以参与。用户反馈有助于塑造我们正在开发的功能，GitHub 上的错误报告有助于使 Files 更加可靠。 Files 由开源社区构建和维护，具有强大的多任务体验、文件标签、深度集成和直观的设计。在",
       "description_en": "A modern file manager that helps users organize their files and folders.",
@@ -3218,9 +3218,8 @@
       "github_url": "https://github.com/FlowiseAI/Flowise",
       "stars": 55610,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 55577,
         "2026-11-19": 55574,
         "2026-11-20": 55576,
         "2026-11-21": 55584,
@@ -3234,7 +3233,8 @@
         "2026-11-29": 55600,
         "2026-11-30": 55605,
         "2026-12-01": 55610,
-        "2026-12-02": 55610
+        "2026-12-02": 55610,
+        "2026-12-03": 55610
       },
       "description_zh": "拖拽式 LLM 应用构建器，无需代码即可创建 AI 工作流。",
       "description_en": "English 繁體中文 简体中文 日本語 한국어 Flowise has been archived. Refer to Future of Flowise Build AI Agents, Visually 📚 Table of Contents - ⚡ Quick Start - 🐳 Docker - 👨‍💻 Developers - 🌱 Env Variables - 📖 Documentation - 🌐 Self Host - ☁️ Flowise Cloud - 🙋 Support - 🙌 Contributing - 📄 License ⚡Quick Start Download and Install NodeJS = 20.0.0 1. Install Flowise bash npm install -g flowise 2. Start Flowise bash npx flowise start 3. Open 🐳 Docker Docker Compose 1. Clone the Flowise project 2. Go to docker folder",
@@ -3286,11 +3286,10 @@
       "slug": "signal-desktop",
       "category": "security-privacy",
       "github_url": "https://github.com/signalapp/Signal-Desktop",
-      "stars": 16761,
+      "stars": 16769,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 16720,
         "2026-11-19": 16720,
         "2026-11-20": 16734,
         "2026-11-21": 16737,
@@ -3304,7 +3303,8 @@
         "2026-11-29": 16748,
         "2026-11-30": 16752,
         "2026-12-01": 16751,
-        "2026-12-02": 16761
+        "2026-12-02": 16761,
+        "2026-12-03": 16769
       },
       "description_zh": "Signal Desktop Signal Desktop 与 Android 或 iOS 上的 Signal 链接，让您可以从 Windows、macOS 和 Linux 计算机发送消息。安装生产版本或通过安装测试版来帮助我们。有问题吗？您可以在我们的支持网站上找到许多常见问题的答案。社区论坛是另一个提问的好地方。发现错误？请搜索描述您的错误的任何现有问题，以避免重复提交。有一个特点",
       "description_en": "A private messenger for Windows, macOS, and Linux.",
@@ -3324,11 +3324,10 @@
       "slug": "open-webui",
       "category": "ai-agent",
       "github_url": "https://github.com/open-webui/open-webui",
-      "stars": 160075,
+      "stars": 160165,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 158982,
         "2026-11-19": 159058,
         "2026-11-20": 159116,
         "2026-11-21": 159184,
@@ -3342,7 +3341,8 @@
         "2026-11-29": 159765,
         "2026-11-30": 159834,
         "2026-12-01": 159960,
-        "2026-12-02": 160075
+        "2026-12-02": 160075,
+        "2026-12-03": 160165
       },
       "description_zh": "美观的 Ollama 网页界面，类 ChatGPT 体验，支持多模型。",
       "description_en": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
@@ -3357,6 +3357,12 @@
       "date_added": "2026-05-12",
       "discussions": [
         {
+          "title": "feat: sandboxed workspace tools that run in Monty, so non-admins can write tools without shell access",
+          "url": "https://github.com/open-webui/open-webui/discussions/35569",
+          "created_at": "2026-12-03T00:01:39Z",
+          "author": "zmnatz"
+        },
+        {
           "title": "When opened from Settings, allow Workspace models to open inside the Settings editor rather than a new tab",
           "url": "https://github.com/open-webui/open-webui/discussions/35539",
           "created_at": "2026-12-02T19:53:00Z",
@@ -3369,22 +3375,16 @@
           "author": "mlei06"
         },
         {
+          "title": "feat: Shared assistants with sponsor-owned API keys and private base models",
+          "url": "https://github.com/open-webui/open-webui/discussions/35600",
+          "created_at": "2026-12-02T14:40:29Z",
+          "author": "herearemytraces"
+        },
+        {
           "title": "Native Sign in with ChatGPT (SIWC) provider",
           "url": "https://github.com/open-webui/open-webui/discussions/35513",
           "created_at": "2026-12-02T10:10:01Z",
           "author": "IvanVokhmintsev"
-        },
-        {
-          "title": "Optional local prompt-injection guardrail for Open WebUI",
-          "url": "https://github.com/open-webui/open-webui/discussions/35512",
-          "created_at": "2026-12-02T08:45:32Z",
-          "author": "benediktveith"
-        },
-        {
-          "title": "feat: admin-configured custom sidebar pages opening as native page tabs",
-          "url": "https://github.com/open-webui/open-webui/discussions/35460",
-          "created_at": "2026-12-01T17:19:17Z",
-          "author": "byackee"
         }
       ]
     },
@@ -3394,11 +3394,10 @@
       "slug": "netdata",
       "category": "system-utils",
       "github_url": "https://github.com/netdata/netdata",
-      "stars": 81749,
+      "stars": 81771,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 81461,
         "2026-11-19": 81469,
         "2026-11-20": 81528,
         "2026-11-21": 81562,
@@ -3412,7 +3411,8 @@
         "2026-11-29": 81682,
         "2026-11-30": 81702,
         "2026-12-01": 81725,
-        "2026-12-02": 81749
+        "2026-12-02": 81749,
+        "2026-12-03": 81771
       },
       "description_zh": "适用于您的基础设施的 X 射线视觉！每个指标，每一秒。没有BS。访问我们的主页 菜单：我们是谁 主要功能 开始使用 工作原理 常见问题解答 文档社区贡献许可证 [!警告] 人们对 Netdata 上瘾。一旦您在系统上使用它，就无法回头。我们是谁 Netdata 是一个开源的实时基础设施监控平台。监控、检测整个基础设施并采取行动。核心优势：即时洞察 – 通过 Netdata，您可以访问每个",
       "description_en": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
@@ -3464,11 +3464,10 @@
       "slug": "documentserver",
       "category": "office-productivity",
       "github_url": "https://github.com/onlyoffice/DocumentServer",
-      "stars": 7189,
+      "stars": 7192,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 7138,
         "2026-11-19": 7142,
         "2026-11-20": 7144,
         "2026-11-21": 7149,
@@ -3482,7 +3481,8 @@
         "2026-11-29": 7176,
         "2026-11-30": 7176,
         "2026-12-01": 7182,
-        "2026-12-02": 7189
+        "2026-12-02": 7189,
+        "2026-12-03": 7192
       },
       "description_zh": "开源在线办公套件，高度兼容 MS Office 格式，支持在线协作。",
       "description_en": "ONLYOFFICE Docs is a free collaborative online office suite comprising viewers and editors for texts, spreadsheets and presentations, forms and PDF, fully compatible with Office Open XML formats: .docx, .xlsx, .pptx and enabling collaborative editing in real time.",
@@ -3534,11 +3534,10 @@
       "slug": "stirling-pdf",
       "category": "office-productivity",
       "github_url": "https://github.com/Stirling-Tools/Stirling-PDF",
-      "stars": 97925,
+      "stars": 98038,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 96883,
         "2026-11-19": 96963,
         "2026-11-20": 97057,
         "2026-11-21": 97122,
@@ -3552,7 +3551,8 @@
         "2026-11-29": 97674,
         "2026-11-30": 97729,
         "2026-12-01": 97845,
-        "2026-12-02": 97925
+        "2026-12-02": 97925,
+        "2026-12-03": 98038
       },
       "description_zh": "全能私有化 PDF 工具箱，支持分割、合并、转换等数十种操作。",
       "description_en": "1 PDF Application on GitHub that lets you edit PDFs on any device anywhere",
@@ -3566,6 +3566,12 @@
       "featured": false,
       "date_added": "2026-05-12",
       "discussions": [
+        {
+          "title": "Write-up: self-hosting Stirling PDF, what's free and what's not",
+          "url": "https://github.com/Stirling-Tools/Stirling-PDF/discussions/9178",
+          "created_at": "2026-12-02T21:14:34Z",
+          "author": "freethehype"
+        },
         {
           "title": "Simplifying Text Annotations, Arrows, and Transparent Overlays",
           "url": "https://github.com/Stirling-Tools/Stirling-PDF/discussions/9153",
@@ -3589,12 +3595,6 @@
           "url": "https://github.com/Stirling-Tools/Stirling-PDF/discussions/8963",
           "created_at": "2026-11-18T12:06:31Z",
           "author": "MefhigosetH"
-        },
-        {
-          "title": "Issue with desktop app 3.3.0",
-          "url": "https://github.com/Stirling-Tools/Stirling-PDF/discussions/8937",
-          "created_at": "2026-11-16T11:14:27Z",
-          "author": "mr-xed"
         }
       ]
     },
@@ -3604,11 +3604,10 @@
       "slug": "bleachbit",
       "category": "system-utils",
       "github_url": "https://github.com/bleachbit/bleachbit",
-      "stars": 7670,
+      "stars": 7679,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 7524,
         "2026-11-19": 7541,
         "2026-11-20": 7543,
         "2026-11-21": 7548,
@@ -3622,7 +3621,8 @@
         "2026-11-29": 7639,
         "2026-11-30": 7644,
         "2026-12-01": 7652,
-        "2026-12-02": 7670
+        "2026-12-02": 7670,
+        "2026-12-03": 7679
       },
       "description_zh": "BleachBit BleachBit 清理文件以释放磁盘空间并维护隐私。从源代码运行 要在不安装的情况下运行 BleachBit，请解压缩 tarball，然后运行以下命令： make -C po local # build conversions python3漂白位.py 然后，检查首选项。然后，选择一些选项，然后单击“预览”。查看文件，相应地切换选项，然后单击删除。有关命令行界面的信息，请运行： python3bleachbit.py --help 阅读有关从 s 运行的更多信息",
       "description_en": "BleachBit BleachBit cleans files to free disk space and to maintain privacy. Running from source To run BleachBit without installation, first install the system dependencies, then build the translations and run it: sh make install-deps # runtime deps (auto-detects Debian/Fedora/openSUSE/Arch) make -C po local # build translations python3 bleachbit.py Many Linux systems have the basic dependencies: you may skip installation, but in case of any issues, please check for missing dependencies. Then,",
@@ -3674,11 +3674,10 @@
       "slug": "nocodb",
       "category": "office-productivity",
       "github_url": "https://github.com/nocodb/nocodb",
-      "stars": 65670,
+      "stars": 65683,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 65560,
         "2026-11-19": 65573,
         "2026-11-20": 65582,
         "2026-11-21": 65594,
@@ -3692,9 +3691,10 @@
         "2026-11-29": 65640,
         "2026-11-30": 65655,
         "2026-12-01": 65663,
-        "2026-12-02": 65670
+        "2026-12-02": 65670,
+        "2026-12-03": 65683
       },
-      "description_zh": "NocoDB is the fastest and easiest way to build databases online. Website Discord Community Twitter Reddit Documentation See other languages » Join Our Community Installation Docker with SQLite bash docker run -d \\ --name noco \\ -v \"$(pwd)\"/nocodb:/usr/app/data/ \\ -p 8080:8080 \\ nocodb/nocodb:latest Docker with PG bash docker run -d \\ --name noco \\ -v \"$(pwd)\"/nocodb:/usr/app/data/ \\ -p 8080:8080 \\ -e NC DB=\"pg://host.docker.internal:5432?u=root&p=password&d=d1\" \\ -e NC AUTH JWT SECRET= 作为 GitHub 上最受欢迎的项目之一，它的成熟度和生态远超同类替代品。",
+      "description_zh": "NocoDB 是在线构建数据库最快、最简单的方法。网站 Discord 社区 Twitter Reddit 文档 查看其他语言 » 加入我们的社区 安装 Docker with SQLite bash docker run -d \\ --name noco \\ -v \"$(pwd)\"/nocodb:/usr/app/data/ \\ -p 8080:8080 \\ nocodb/nocodb:latest Docker with PG bash docker run -d \\ --name noco \\ -v “$(pwd)”/nocodb:/usr/app/data/ \\ -p 8080:8080 \\ -e NC DB=\"pg://host.docker.internal:5432?u=root&p=password&d=d1\" \\ -e NC AUTH JWT SECRET= 凭借庞大的社区和持续的更新，该项目已成为这一领域的标杆级开源方案。",
       "description_en": "NocoDB is the fastest and easiest way to build databases online. Website • Discord • Community • Twitter • Reddit • Documentation See other languages » Join Our Community Installation Docker with SQLite bash docker run -d \\ --name noco \\ -v \"$(pwd)\"/nocodb:/usr/app/data/ \\ -p 8080:8080 \\ nocodb/nocodb:latest Docker with PG bash docker run -d \\ --name noco \\ -v \"$(pwd)\"/nocodb:/usr/app/data/ \\ -p 8080:8080 \\ -e NC DB=\"pg://host.docker.internal:5432?u=root&p=password&d=d1\" \\ -e NC AUTH JWT SECRET=",
       "alternative_to": "Airtable",
       "tags": [
@@ -3744,11 +3744,10 @@
       "slug": "handbrake",
       "category": "media-video",
       "github_url": "https://github.com/HandBrake/HandBrake",
-      "stars": 25217,
+      "stars": 25232,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 25040,
         "2026-11-19": 25053,
         "2026-11-20": 25064,
         "2026-11-21": 25076,
@@ -3762,7 +3761,8 @@
         "2026-11-29": 25163,
         "2026-11-30": 25200,
         "2026-12-01": 25196,
-        "2026-12-02": 25217
+        "2026-12-02": 25217,
+        "2026-12-03": 25232
       },
       "description_zh": "HandBrake HandBrake 是一款适用于 Linux、Mac 和 Windows 的开源视频转码器，获得 GNU 通用公共许可证 (GPL) 第 2 版许可。HandBrake 可以拍摄您已有的视频并制作可在您的手机、平板电脑、电视媒体播放器、游戏机、计算机或 Web 浏览器（几乎任何支持现代视频格式的设备）上运行的新视频。 HandBrake 适用于最常见的视频文件和格式，包括由消费者和专业摄像机、移动设备创建的文件和格式",
       "description_en": "HandBrake HandBrake is an open-source video transcoder available for Linux, Mac, and Windows, licensed under the GNU General Public License (GPL) Version 2. HandBrake takes videos you already have and makes new ones that work on your mobile phone, tablet, TV media player, game console, computer, or web browser—nearly anything that supports modern video formats. HandBrake works with most common video files and formats, including ones created by consumer and professional video cameras, mobile devi",
@@ -3776,6 +3776,12 @@
       "featured": false,
       "date_added": "2026-05-13",
       "discussions": [
+        {
+          "title": "Handbrake destroying my entire office 2016 pro plus suite - click to run version",
+          "url": "https://github.com/HandBrake/HandBrake/discussions/8322",
+          "created_at": "2026-12-03T18:22:00Z",
+          "author": "rmac666"
+        },
         {
           "title": "Which HandBrake setting makes a gameplay clip constant 60 FPS?",
           "url": "https://github.com/HandBrake/HandBrake/discussions/8318",
@@ -3799,12 +3805,6 @@
           "url": "https://github.com/HandBrake/HandBrake/discussions/8304",
           "created_at": "2026-11-24T00:18:51Z",
           "author": "Awesomeman997"
-        },
-        {
-          "title": "It is staggering how many questions reamin Unanswered!",
-          "url": "https://github.com/HandBrake/HandBrake/discussions/8273",
-          "created_at": "2026-11-17T06:53:36Z",
-          "author": "Barca5093"
         }
       ]
     },
@@ -3814,11 +3814,10 @@
       "slug": "appflowy",
       "category": "office-productivity",
       "github_url": "https://github.com/AppFlowy-IO/appflowy",
-      "stars": 79887,
+      "stars": 79926,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 79113,
         "2026-11-19": 79180,
         "2026-11-20": 79233,
         "2026-11-21": 79283,
@@ -3832,7 +3831,8 @@
         "2026-11-29": 79726,
         "2026-11-30": 79782,
         "2026-12-01": 79836,
-        "2026-12-02": 79887
+        "2026-12-02": 79887,
+        "2026-12-03": 79926
       },
       "description_zh": "通过 AI 将项目、wiki 和团队结合在一起。 AppFlowy 是人工智能协作工作空间，您可以在不失去对数据控制的情况下实现更多目标。领先的开源 Notion 替代方案。",
       "description_en": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
@@ -3884,11 +3884,10 @@
       "slug": "n8n",
       "category": "dev-tools",
       "github_url": "https://github.com/n8n-io/n8n",
-      "stars": 212874,
+      "stars": 213037,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 210900,
         "2026-11-19": 211209,
         "2026-11-20": 211461,
         "2026-11-21": 211562,
@@ -3902,7 +3901,8 @@
         "2026-11-29": 212407,
         "2026-11-30": 212517,
         "2026-12-01": 212721,
-        "2026-12-02": 212874
+        "2026-12-02": 212874,
+        "2026-12-03": 213037
       },
       "description_zh": "开源自动化平台，可自托管连接超过 300+ 应用的 API。",
       "description_en": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
@@ -3922,11 +3922,10 @@
       "slug": "lmms",
       "category": "media-video",
       "github_url": "https://github.com/LMMS/lmms",
-      "stars": 10757,
+      "stars": 10767,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 10684,
         "2026-11-19": 10688,
         "2026-11-20": 10695,
         "2026-11-21": 10698,
@@ -3940,7 +3939,8 @@
         "2026-11-29": 10746,
         "2026-11-30": 10752,
         "2026-12-01": 10754,
-        "2026-12-02": 10757
+        "2026-12-02": 10757,
+        "2026-12-03": 10767
       },
       "description_zh": "LMMS 跨平台音乐制作软件网站⦁︎ 发布⦁︎ 开发者wiki ⦁︎ 用户手册⦁︎ 展示⦁︎ 共享平台 什么是LMMS？ LMMS 是一款专为音乐制作而设计的开源跨平台数字音频工作站。它包括先进的钢琴卷帘、节拍音序器、歌曲编辑器和用于创作、编曲和混合音乐的混音器。默认情况下，它附带 15 多个合成器插件，以及 VST2 和 SoundFont2 支持。具有用于编排旋律、样本的歌曲编辑器",
       "description_en": "LMMS Cross-platform music production software Website ⦁︎ Releases ⦁︎ User manual ⦁︎ Showcase ⦁︎ Sharing platform ⦁︎ Developer wiki ⦁︎ Internal documentation What is LMMS? LMMS is an open-source cross-platform digital audio workstation designed for music production. It includes an advanced Piano Roll, Beat Sequencer, Song Editor, and Mixer for composing, arranging, and mixing music. It comes with 15+ synthesizer plugins by default, along with VST2 and SoundFont2 support. Features Song-Editor for",
@@ -3992,11 +3992,10 @@
       "slug": "zed",
       "category": "dev-tools",
       "github_url": "https://github.com/zed-industries/zed",
-      "stars": 96230,
+      "stars": 96316,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 95246,
         "2026-11-19": 95297,
         "2026-11-20": 95357,
         "2026-11-21": 95440,
@@ -4010,7 +4009,8 @@
         "2026-11-29": 95932,
         "2026-11-30": 96022,
         "2026-12-01": 96118,
-        "2026-12-02": 96230
+        "2026-12-02": 96230,
+        "2026-12-03": 96316
       },
       "description_zh": "以思想的速度编写代码 – Zed 是一款高性能、多人代码编辑器，由 Atom 和 Tree-sitter 的创建者开发。",
       "description_en": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
@@ -4025,34 +4025,34 @@
       "date_added": "2026-05-17",
       "discussions": [
         {
-          "title": "Add an indicator for Unsaved files with Tabs off",
-          "url": "https://github.com/zed-industries/zed/discussions/67759",
-          "created_at": "2026-12-02T19:55:12Z",
-          "author": "gfx687"
+          "title": "Kinetic scroll momentum/inertia for touchpads on Linux.",
+          "url": "https://github.com/zed-industries/zed/discussions/67820",
+          "created_at": "2026-12-03T22:57:45Z",
+          "author": "tropicaaal"
         },
         {
-          "title": "Open a changed file's diff from the Project Panel",
-          "url": "https://github.com/zed-industries/zed/discussions/67757",
-          "created_at": "2026-12-02T19:18:54Z",
-          "author": "cchirag"
+          "title": "Allow Independent Font Customisation for the Debugger",
+          "url": "https://github.com/zed-industries/zed/discussions/67819",
+          "created_at": "2026-12-03T22:08:39Z",
+          "author": "WayneLambert"
         },
         {
-          "title": "Display generation and prefill speed (tokens per second) for llama.cpp",
-          "url": "https://github.com/zed-industries/zed/discussions/67756",
-          "created_at": "2026-12-02T19:00:48Z",
-          "author": "Shatur"
+          "title": "Allow customizing inline code and emphasis colors in Markdown Preview",
+          "url": "https://github.com/zed-industries/zed/discussions/67809",
+          "created_at": "2026-12-03T18:58:03Z",
+          "author": "mahoSirin"
         },
         {
-          "title": "Keep preserved files in Agent Review after Reject",
-          "url": "https://github.com/zed-industries/zed/discussions/67755",
-          "created_at": "2026-12-02T18:40:21Z",
-          "author": "Taz33m"
+          "title": "Add an option to ask confirmation before spawning a sub-agent",
+          "url": "https://github.com/zed-industries/zed/discussions/67800",
+          "created_at": "2026-12-03T15:41:14Z",
+          "author": "gdurif"
         },
         {
-          "title": "Please add option to change search in terminal shortcut",
-          "url": "https://github.com/zed-industries/zed/discussions/67740",
-          "created_at": "2026-12-02T09:32:53Z",
-          "author": "borger-commits"
+          "title": "Support /copy and /export (or an equivalent) for Claude Code threads in the Agent Panel",
+          "url": "https://github.com/zed-industries/zed/discussions/67797",
+          "created_at": "2026-12-03T14:15:19Z",
+          "author": "MuriloWatanabe"
         }
       ]
     },
@@ -4062,11 +4062,10 @@
       "slug": "tabby",
       "category": "ai-agent",
       "github_url": "https://github.com/TabbyML/tabby",
-      "stars": 33943,
+      "stars": 33942,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 33933,
         "2026-11-19": 33932,
         "2026-11-20": 33931,
         "2026-11-21": 33933,
@@ -4080,7 +4079,8 @@
         "2026-11-29": 33949,
         "2026-11-30": 33947,
         "2026-12-01": 33944,
-        "2026-12-02": 33943
+        "2026-12-02": 33943,
+        "2026-12-03": 33942
       },
       "description_zh": "🐾 Tabby 📚 文档 • 💬 Slack • 🗺️ 路线图 English 简体中文 日本语 Tabby 是一款自托管 AI 编码助手，提供 GitHub Copilot 的开源和本地替代方案。它拥有几个关键特性： 独立，无需 DBMS 或云服务。 OpenAPI接口，易于与现有基础设施（例如Cloud IDE）集成。支持消费级 GPU。 🔥 新增功能 12/12/2025 通过将 GitHub 问题连接到 Pochi 任务并直接从 s 创建 PR 来实现它们",
       "description_en": "🐾 Tabby 📚 Docs • 💬 Slack • 🗺️ Roadmap English 简体中文 日本語 Tabby is a self-hosted AI coding assistant, offering an open-source and on-premises alternative to GitHub Copilot. It boasts several key features: Self-contained, with no need for a DBMS or cloud service. OpenAPI interface, easy to integrate with existing infrastructure (e.g Cloud IDE). Supports consumer-grade GPUs. 🔥 What's New 12/12/2025 Get your GitHub issues implemented by connecting them to Pochi tasks and create PRs directly from the s",
@@ -4132,11 +4132,10 @@
       "slug": "umami",
       "category": "dev-tools",
       "github_url": "https://github.com/umami-software/umami",
-      "stars": 40539,
+      "stars": 40574,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 40212,
         "2026-11-19": 40225,
         "2026-11-20": 40250,
         "2026-11-21": 40271,
@@ -4150,7 +4149,8 @@
         "2026-11-29": 40470,
         "2026-11-30": 40486,
         "2026-12-01": 40504,
-        "2026-12-02": 40539
+        "2026-12-02": 40539,
+        "2026-12-03": 40574
       },
       "description_zh": "Umami 是一个隐私优先的分析平台。将流量、营销活动、行为、转化和收入集中于一处 — 无 Cookie、无跟踪、自托管或在云端。 高 Star 数和活跃的社区证明了它的价值，是一个非常靠谱的开源替代。",
       "description_en": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
@@ -4164,6 +4164,12 @@
       "featured": false,
       "date_added": "2026-05-19",
       "discussions": [
+        {
+          "title": "v3.5.1",
+          "url": "https://github.com/umami-software/umami/discussions/4844",
+          "created_at": "2026-12-02T23:12:08Z",
+          "author": "mikecao"
+        },
         {
           "title": "Measured: Umami's Redis cache path on Redis 8, Valkey 8.1 and KiviDB (all tuned for 4 cores)",
           "url": "https://github.com/umami-software/umami/discussions/4809",
@@ -4187,12 +4193,6 @@
           "url": "https://github.com/umami-software/umami/discussions/4761",
           "created_at": "2026-11-12T02:57:20Z",
           "author": "mikecao"
-        },
-        {
-          "title": "Zero analytics by default: an env-gated Umami Cloud script in a client-only Next.js app",
-          "url": "https://github.com/umami-software/umami/discussions/4754",
-          "created_at": "2026-11-10T02:01:17Z",
-          "author": "geMH"
         }
       ]
     },
@@ -4202,11 +4202,10 @@
       "slug": "sillytavern",
       "category": "ai-agent",
       "github_url": "https://github.com/SillyTavern/SillyTavern",
-      "stars": 36319,
+      "stars": 36357,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 35768,
         "2026-11-19": 35812,
         "2026-11-20": 35854,
         "2026-11-21": 35889,
@@ -4220,7 +4219,8 @@
         "2026-11-29": 36197,
         "2026-11-30": 36243,
         "2026-12-01": 36278,
-        "2026-12-02": 36319
+        "2026-12-02": 36319,
+        "2026-12-03": 36357
       },
       "description_zh": "开源 AI 角色扮演前端，支持多种 LLM 后端，可自定义角色卡片。",
       "description_en": "![][cover] English German 中文 繁體中文 日本語 Русский 한국어 SillyTavern provides a single unified interface for many LLM APIs (KoboldAI/CPP, Horde, NovelAI, Ooba, Tabby, OpenAI, OpenRouter, Claude, Mistral and more), a mobile-friendly layout, Visual Novel Mode, Automatic1111 & ComfyUI API image generation integration, TTS, WorldInfo (lorebooks), customizable UI, auto-translate, more prompt options than you'd ever want or need, and endless growth potential via third-party extensions. We have a Documentatio",
@@ -4272,11 +4272,10 @@
       "slug": "photoprism",
       "category": "media-video",
       "github_url": "https://github.com/photoprism/photoprism",
-      "stars": 40509,
+      "stars": 40510,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 40459,
         "2026-11-19": 40463,
         "2026-11-20": 40468,
         "2026-11-21": 40467,
@@ -4290,7 +4289,8 @@
         "2026-11-29": 40488,
         "2026-11-30": 40495,
         "2026-12-01": 40502,
-        "2026-12-02": 40509
+        "2026-12-02": 40509,
+        "2026-12-03": 40510
       },
       "description_zh": "PhotoPrism：用图片浏览您的生活 PhotoPrism® 是一款适用于去中心化网络的人工智能照片应用程序。它利用最新技术自动标记和查找图片，而不会妨碍您。您可以在家中、私人服务器上或在云中运行它。为了获得第一印象，欢迎您体验我们的公开演示。请注意不要上传任何私人、非法或攻击性的图片。功能概述## 我们的使命是提供最多的用户和隐私",
       "description_en": "PhotoPrism: Browse Your Life in Pictures PhotoPrism® is an AI-powered, privacy-first app for browsing, organizing, and sharing photos and videos. It helps tag, search, and rediscover media without getting in your way, whether self-hosted or in the cloud. To get a first impression, you are welcome to play with our public demo. Please be careful not to upload any private, unlawful or offensive pictures. Feature Overview ## Our mission is to provide the most user- and privacy-friendly solution to k",
@@ -4342,11 +4342,10 @@
       "slug": "mindsdb",
       "category": "ai-agent",
       "github_url": "https://github.com/mindsdb/mindsdb",
-      "stars": 39910,
+      "stars": 39912,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 39866,
         "2026-11-19": 39866,
         "2026-11-20": 39867,
         "2026-11-21": 39867,
@@ -4360,7 +4359,8 @@
         "2026-11-29": 39900,
         "2026-11-30": 39901,
         "2026-12-01": 39901,
-        "2026-12-02": 39910
+        "2026-12-02": 39910,
+        "2026-12-03": 39912
       },
       "description_zh": "该平台致力于为应用人工智能构建开放基础，专为寻求可真正控制、扩展和部署到任何地方的生产就绪型人工智能系统的人们而设计。",
       "description_en": "The unified workspace where open-source models get things done for you.",
@@ -4412,11 +4412,10 @@
       "slug": "plane",
       "category": "dev-tools",
       "github_url": "https://github.com/makeplane/plane",
-      "stars": 63636,
+      "stars": 63707,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 62656,
         "2026-11-19": 62744,
         "2026-11-20": 62827,
         "2026-11-21": 62877,
@@ -4430,7 +4429,8 @@
         "2026-11-29": 63343,
         "2026-11-30": 63451,
         "2026-12-01": 63552,
-        "2026-12-02": 63636
+        "2026-12-02": 63636,
+        "2026-12-03": 63707
       },
       "description_zh": "🔥🔥🔥 开源 Jira、Linear、Monday 和 ClickUp 替代方案。 Plane 是一个现代项目管理平台，用于管理任务、冲刺、文档和分类。",
       "description_en": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
@@ -4486,9 +4486,8 @@
       "github_url": "https://github.com/pneumaticapp/pneumaticworkflow",
       "stars": 323,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 320,
         "2026-11-19": 320,
         "2026-11-20": 320,
         "2026-11-21": 320,
@@ -4502,7 +4501,8 @@
         "2026-11-29": 322,
         "2026-11-30": 322,
         "2026-12-01": 323,
-        "2026-12-02": 323
+        "2026-12-02": 323,
+        "2026-12-03": 323
       },
       "description_zh": "免费且可获取源代码的 Apache 2.0 许可的轻量级工作流自动化工具。",
       "description_en": "Free and source-available Apache 2.0 licensed lightweight workflow automation tool.",
@@ -4550,11 +4550,10 @@
       "slug": "coolify",
       "category": "dev-tools",
       "github_url": "https://github.com/coollabsio/coolify",
-      "stars": 67520,
+      "stars": 67632,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 66202,
         "2026-11-19": 66236,
         "2026-11-20": 66279,
         "2026-11-21": 66312,
@@ -4568,7 +4567,8 @@
         "2026-11-29": 67215,
         "2026-11-30": 67306,
         "2026-12-01": 67420,
-        "2026-12-02": 67520
+        "2026-12-02": 67520,
+        "2026-12-03": 67632
       },
       "description_zh": "Vercel、Heroku 和 Netlify 的开源、自托管 PaaS 替代品，让您可以在自己的服务器上轻松部署静态站点、数据库、全栈应用程序和 280 多个一键式服务。",
       "description_en": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
@@ -4585,6 +4585,24 @@
       "date_added": "2026-05-20",
       "discussions": [
         {
+          "title": "Let Coolify update the cloudflared container it deploys for server tunnels",
+          "url": "https://github.com/coollabsio/coolify/discussions/12785",
+          "created_at": "2026-12-03T15:11:46Z",
+          "author": "pacnpal"
+        },
+        {
+          "title": "Docker compose - Environment variables - top config element",
+          "url": "https://github.com/coollabsio/coolify/discussions/12781",
+          "created_at": "2026-12-03T00:58:42Z",
+          "author": "nuxwin"
+        },
+        {
+          "title": "Drag and drop container file",
+          "url": "https://github.com/coollabsio/coolify/discussions/12779",
+          "created_at": "2026-12-02T22:41:22Z",
+          "author": "mike-5345"
+        },
+        {
           "title": "Allow scheduling of server reboot",
           "url": "https://github.com/coollabsio/coolify/discussions/12776",
           "created_at": "2026-12-02T16:02:21Z",
@@ -4595,24 +4613,6 @@
           "url": "https://github.com/coollabsio/coolify/discussions/12775",
           "created_at": "2026-12-02T15:06:00Z",
           "author": "benjaminmee"
-        },
-        {
-          "title": "OpenTodo",
-          "url": "https://github.com/coollabsio/coolify/discussions/12774",
-          "created_at": "2026-12-02T14:42:34Z",
-          "author": "pixari"
-        },
-        {
-          "title": "Canvas: open resources in a tabbed side panel (Deployments · Logs · Variables · Metrics · Terminal · Settings)",
-          "url": "https://github.com/coollabsio/coolify/discussions/12773",
-          "created_at": "2026-12-02T13:17:20Z",
-          "author": "Mrhamza01"
-        },
-        {
-          "title": "Coneshare - Open-source self-hosted Virtual Data Room & DocSend / Papermark alternative",
-          "url": "https://github.com/coollabsio/coolify/discussions/12732",
-          "created_at": "2026-12-01T08:15:41Z",
-          "author": "xiez"
         }
       ]
     },
@@ -4622,11 +4622,10 @@
       "slug": "paperless-ngx",
       "category": "office-productivity",
       "github_url": "https://github.com/paperless-ngx/paperless-ngx",
-      "stars": 48887,
+      "stars": 48913,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 48240,
         "2026-11-19": 48300,
         "2026-11-20": 48365,
         "2026-11-21": 48418,
@@ -4640,7 +4639,8 @@
         "2026-11-29": 48760,
         "2026-11-30": 48808,
         "2026-12-01": 48848,
-        "2026-12-02": 48887
+        "2026-12-02": 48887,
+        "2026-12-03": 48913
       },
       "description_zh": "社区支持的强大文档管理系统：扫描、索引和归档您的所有文档",
       "description_en": "A community-supported supercharged document management system: scan, index and archive all your documents",
@@ -4654,6 +4654,18 @@
       "featured": false,
       "date_added": "2026-05-20",
       "discussions": [
+        {
+          "title": "[Support] jinja2 macros",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/14969",
+          "created_at": "2026-12-03T14:34:33Z",
+          "author": "doc-huebi"
+        },
+        {
+          "title": "Paperless Split for Paperless NGX - Splits scanned stacks of paper into single documents (with AI Models)",
+          "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/14968",
+          "created_at": "2026-12-03T13:06:14Z",
+          "author": "Eckham"
+        },
         {
           "title": "[Feature Request] Filter tags, correspondents, document types and storage paths by owner and permissions",
           "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/14962",
@@ -4671,18 +4683,6 @@
           "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/14914",
           "created_at": "2026-11-29T17:16:08Z",
           "author": "mvoigt1971"
-        },
-        {
-          "title": "[Feature Request] OCRia-nano-1 for OCR",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/14913",
-          "created_at": "2026-11-29T15:06:57Z",
-          "author": "tux2000"
-        },
-        {
-          "title": "[Support] Regression in v3: saving a document takes 3-4 s on HDD storage (synchronous tantivy commit)",
-          "url": "https://github.com/paperless-ngx/paperless-ngx/discussions/14911",
-          "created_at": "2026-11-29T10:59:11Z",
-          "author": "easychrissi"
         }
       ]
     },
@@ -4692,11 +4692,10 @@
       "slug": "zentaopms",
       "category": "system-utils",
       "github_url": "https://github.com/easysoft/zentaopms",
-      "stars": 1728,
+      "stars": 1730,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 1725,
         "2026-11-19": 1725,
         "2026-11-20": 1725,
         "2026-11-21": 1725,
@@ -4710,7 +4709,8 @@
         "2026-11-29": 1728,
         "2026-11-30": 1728,
         "2026-12-01": 1728,
-        "2026-12-02": 1728
+        "2026-12-02": 1728,
+        "2026-12-03": 1730
       },
       "description_zh": "Zentao是一款敏捷（scrum）项目管理系统/工具，永久免费升级！​",
       "description_en": "Zentao is an agile(scrum) project management system/tool, Free Upgrade Forever!​",
@@ -4746,11 +4746,10 @@
       "slug": "changedetection-io",
       "category": "dev-tools",
       "github_url": "https://github.com/dgtlmoon/changedetection.io",
-      "stars": 36194,
+      "stars": 36213,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 35876,
         "2026-11-19": 35895,
         "2026-11-20": 35913,
         "2026-11-21": 35932,
@@ -4764,7 +4763,8 @@
         "2026-11-29": 36119,
         "2026-11-30": 36132,
         "2026-12-01": 36160,
-        "2026-12-02": 36194
+        "2026-12-02": 36194,
+        "2026-12-03": 36213
       },
       "description_zh": "用于网站更改检测、网页监控和网站更改警报的最佳和最简单的工具。非常适合跟踪内容更改、降价、补货警报和网站篡改监控 - 全部免费或享受我们的 SaaS 计划！",
       "description_en": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
@@ -4818,11 +4818,10 @@
       "slug": "manticoresearch",
       "category": "dev-tools",
       "github_url": "https://github.com/manticoresoftware/manticoresearch",
-      "stars": 12113,
+      "stars": 12114,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 12093,
         "2026-11-19": 12096,
         "2026-11-20": 12097,
         "2026-11-21": 12097,
@@ -4836,7 +4835,8 @@
         "2026-11-29": 12107,
         "2026-11-30": 12109,
         "2026-12-01": 12111,
-        "2026-12-02": 12113
+        "2026-12-02": 12113,
+        "2026-12-03": 12114
       },
       "description_zh": "易于使用的开源快速数据库用于搜索 Elasticsearch 的良好替代品 ELK 堆栈中 E 的直接替代品",
       "description_en": "Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.",
@@ -4892,9 +4892,8 @@
       "github_url": "https://github.com/Axym-Labs/LetoReader",
       "stars": 317,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 319,
         "2026-11-19": 319,
         "2026-11-20": 318,
         "2026-11-21": 318,
@@ -4908,7 +4907,8 @@
         "2026-11-29": 317,
         "2026-11-30": 317,
         "2026-12-01": 317,
-        "2026-12-02": 317
+        "2026-12-02": 317,
+        "2026-12-03": 317
       },
       "description_zh": "一个免费的自托管快速阅读器。高度可定制。实现分块 (RSVP)、节奏和突出显示。仅现代 UI 和本地存储。",
       "description_en": "A free self-hostable speed reader. Highly customizable. Implements chunking (RSVP), pacing and highlighting. Modern UI and local-storage only.",
@@ -4930,11 +4930,10 @@
       "slug": "certimate",
       "category": "dev-tools",
       "github_url": "https://github.com/certimate-go/certimate",
-      "stars": 9479,
+      "stars": 9482,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 9457,
         "2026-11-19": 9459,
         "2026-11-20": 9458,
         "2026-11-21": 9458,
@@ -4948,7 +4947,8 @@
         "2026-11-29": 9477,
         "2026-11-30": 9478,
         "2026-12-01": 9478,
-        "2026-12-02": 9479
+        "2026-12-02": 9479,
+        "2026-12-03": 9482
       },
       "description_zh": "开源免费的自托管 SSL 证书 ACME 工具，以可视化方式自动执行签发、部署、续订和监控的全周期。 开源免费的自托管SSL证书ACME工具，完全申请、部署、续期、监控全流程自动化可视化，支持主流主流云厂商。",
       "description_en": "An open-source and free self-hosted SSL certificates ACME tool, automates the full-cycle of issuance, deployment, renewal, and monitoring visually. 完全开源免费的自托管 SSL 证书 ACME 工具，申请、部署、续期、监控全流程自动化可视化，支持各大主流云厂商。",
@@ -4972,9 +4972,8 @@
       "github_url": "https://github.com/astuto/astuto",
       "stars": 2341,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 2345,
         "2026-11-19": 2345,
         "2026-11-20": 2344,
         "2026-11-21": 2344,
@@ -4988,7 +4987,8 @@
         "2026-11-29": 2342,
         "2026-11-30": 2341,
         "2026-12-01": 2341,
-        "2026-12-02": 2341
+        "2026-12-02": 2341,
+        "2026-12-03": 2341
       },
       "description_zh": "一个免费、开源、自托管的客户反馈工具 🦊",
       "description_en": "A free, open source, self-hosted customer feedback tool 🦊",
@@ -5012,9 +5012,8 @@
       "github_url": "https://github.com/SignTools/SignTools",
       "stars": 2267,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 2257,
         "2026-11-19": 2261,
         "2026-11-20": 2261,
         "2026-11-21": 2261,
@@ -5028,7 +5027,8 @@
         "2026-11-29": 2265,
         "2026-11-30": 2267,
         "2026-12-01": 2267,
-        "2026-12-02": 2267
+        "2026-12-02": 2267,
+        "2026-12-03": 2267
       },
       "description_zh": "✒ 一个免费的自托管平台，无需计算机即可侧载 iOS 应用程序",
       "description_en": "✒ A free, self-hosted platform to sideload iOS apps without a computer",
@@ -5050,11 +5050,10 @@
       "slug": "drawio",
       "category": "design-tools",
       "github_url": "https://github.com/jgraph/drawio",
-      "stars": 9710,
+      "stars": 9728,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 9446,
         "2026-11-19": 9467,
         "2026-11-20": 9483,
         "2026-11-21": 9499,
@@ -5068,7 +5067,8 @@
         "2026-11-29": 9636,
         "2026-11-30": 9657,
         "2026-12-01": 9681,
-        "2026-12-02": 9710
+        "2026-12-02": 9710,
+        "2026-12-03": 9728
       },
       "description_zh": "draw.io 关于draw.io 是一个可配置的图表和白板应用程序，由draw.io Ltd（以前称为JGraph）和draw.io AG 共同拥有和开发。我们还在 License 上运行生产部署。此存储库中的源代码已根据 Apache License 2.0 获得许可。图标集、模板库和图表模板根据以下条款提供： 本软件中包含的图标集和模板库以及任何衍生产品",
       "description_en": "draw.io is a JavaScript, client-side editor for general diagramming.",
@@ -5120,11 +5120,10 @@
       "slug": "respectaso",
       "category": "dev-tools",
       "github_url": "https://github.com/respectlytics/respectaso",
-      "stars": 554,
+      "stars": 555,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 545,
         "2026-11-19": 545,
         "2026-11-20": 546,
         "2026-11-21": 547,
@@ -5138,7 +5137,8 @@
         "2026-11-29": 553,
         "2026-11-30": 553,
         "2026-12-01": 553,
-        "2026-12-02": 554
+        "2026-12-02": 554,
+        "2026-12-03": 555
       },
       "description_zh": "免费开源 ASO 关键词研究工具 — 通过 Docker 自托管。没有 API 密钥、没有帐户、没有数据离开您的机器。",
       "description_en": "Free, open-source ASO keyword research tool for macOS. No API keys, no accounts, and your research stays on your Mac.",
@@ -5160,11 +5160,10 @@
       "slug": "openscreen",
       "category": "dev-tools",
       "github_url": "https://github.com/siddharthvaddem/openscreen",
-      "stars": 40038,
+      "stars": 40040,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 40030,
         "2026-11-19": 40027,
         "2026-11-20": 40026,
         "2026-11-21": 40032,
@@ -5178,7 +5177,8 @@
         "2026-11-29": 40041,
         "2026-11-30": 40038,
         "2026-12-01": 40039,
-        "2026-12-02": 40038
+        "2026-12-02": 40038,
+        "2026-12-03": 40040
       },
       "description_zh": "免费创建令人惊叹的演示。开源、无订阅、无水印、免费用于商业用途。 Screen Studio 的替代品。",
       "description_en": "Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.",
@@ -5200,11 +5200,10 @@
       "slug": "vito",
       "category": "dev-tools",
       "github_url": "https://github.com/vitodeploy/vito",
-      "stars": 3284,
+      "stars": 3286,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 3278,
         "2026-11-19": 3280,
         "2026-11-20": 3281,
         "2026-11-21": 3281,
@@ -5218,7 +5217,8 @@
         "2026-11-29": 3282,
         "2026-11-30": 3282,
         "2026-12-01": 3284,
-        "2026-12-02": 3284
+        "2026-12-02": 3284,
+        "2026-12-03": 3286
       },
       "description_zh": "关于 Vito Vito 是一个自托管 Web 应用程序，可帮助您轻松管理服务器并将 PHP 应用程序部署到生产服务器中。快速入门 sh bash <(curl -Ls 功能 - 配置和管理服务器 - 轻松的数据库管理，支持 Mysql 和 MariaDB - 部署 PHP 应用程序，例如 Laravel - 管理服务器的防火墙 - 支持自定义和 Letsencrypt SSL - 使用主管来处理队列 - 管理服务器的服务 - 将 SSH 密钥部署到",
       "description_en": "About Vito Vito is a self-hosted web application that helps you manage your servers and deploy your PHP applications into production servers without a hassle. Quick Start sh bash <(curl -Ls Features - Provisions and Manages the server - Easy database management, Supports Mysql and MariaDB - Deploy your PHP applications such as Laravel - Manage your server's firewall - Supports Custom and Letsencrypt SSL - Uses supervisor to handle queues - Manages server's services - Deploy your SSH Keys to the",
@@ -5272,11 +5272,10 @@
       "slug": "dokploy",
       "category": "dev-tools",
       "github_url": "https://github.com/Dokploy/dokploy",
-      "stars": 38854,
+      "stars": 38880,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 38583,
         "2026-11-19": 38604,
         "2026-11-20": 38619,
         "2026-11-21": 38628,
@@ -5290,7 +5289,8 @@
         "2026-11-29": 38773,
         "2026-11-30": 38790,
         "2026-12-01": 38812,
-        "2026-12-02": 38854
+        "2026-12-02": 38854,
+        "2026-12-03": 38880
       },
       "description_zh": "Vercel、Netlify 和 Heroku 的开源替代品。 该项目已被大量用户验证，稳定性和功能性都值得肯定。",
       "description_en": "Open Source Alternative to Vercel, Netlify and Heroku.",
@@ -5313,12 +5313,6 @@
           "author": "fabio13araujo"
         },
         {
-          "title": "Dokman: a mobile app for Dokploy (push for deploys, logs and redeploy from your phone)",
-          "url": "https://github.com/Dokploy/dokploy/discussions/6114",
-          "created_at": "2026-11-24T12:24:50Z",
-          "author": "hemanthrajv"
-        },
-        {
           "title": "Portage: an open-source tool to migrate projects from Coolify to Dokploy",
           "url": "https://github.com/Dokploy/dokploy/discussions/6111",
           "created_at": "2026-11-24T07:40:49Z",
@@ -5335,6 +5329,12 @@
           "url": "https://github.com/Dokploy/dokploy/discussions/6045",
           "created_at": "2026-11-17T05:52:43Z",
           "author": "codeopscontact"
+        },
+        {
+          "title": "Standard Docker or Kiri Docker",
+          "url": "https://github.com/Dokploy/dokploy/discussions/6026",
+          "created_at": "2026-11-15T05:54:04Z",
+          "author": "raksmeykang"
         }
       ]
     },
@@ -5344,11 +5344,10 @@
       "slug": "chatwoot",
       "category": "ai-agent",
       "github_url": "https://github.com/chatwoot/chatwoot",
-      "stars": 40924,
+      "stars": 40972,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 40073,
         "2026-11-19": 40145,
         "2026-11-20": 40219,
         "2026-11-21": 40269,
@@ -5362,7 +5361,8 @@
         "2026-11-29": 40750,
         "2026-11-30": 40810,
         "2026-12-01": 40873,
-        "2026-12-02": 40924
+        "2026-12-02": 40924,
+        "2026-12-03": 40972
       },
       "description_zh": "开源实时聊天、电子邮件支持、全渠道服务台。 Intercom、Zendesk、Salesforce Service Cloud 等的替代方案。 该项目在社区中拥有极高的人气，是同类替代方案中的佼佼者。",
       "description_en": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
@@ -5416,11 +5416,10 @@
       "slug": "jellyfin",
       "category": "media-video",
       "github_url": "https://github.com/jellyfin/jellyfin",
-      "stars": 59996,
+      "stars": 60034,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 59483,
         "2026-11-19": 59526,
         "2026-11-20": 59563,
         "2026-11-21": 59596,
@@ -5434,7 +5433,8 @@
         "2026-11-29": 59868,
         "2026-11-30": 59917,
         "2026-12-01": 59964,
-        "2026-12-02": 59996
+        "2026-12-02": 59996,
+        "2026-12-03": 60034
       },
       "description_zh": "自由软件媒体系统 - 服务器后端和 API",
       "description_en": "The Free Software Media System - Server Backend & API",
@@ -5486,11 +5486,10 @@
       "slug": "legendary",
       "category": "dev-tools",
       "github_url": "https://github.com/legendary-gl/legendary",
-      "stars": 5373,
+      "stars": 5374,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 5362,
         "2026-11-19": 5362,
         "2026-11-20": 5361,
         "2026-11-21": 5361,
@@ -5504,7 +5503,8 @@
         "2026-11-29": 5369,
         "2026-11-30": 5372,
         "2026-12-01": 5372,
-        "2026-12-02": 5373
+        "2026-12-02": 5373,
+        "2026-12-03": 5374
       },
       "description_zh": "Legendary - Epic Games Launcher 的免费开源替代品 虽然 Star 数不算顶尖，但功能已相当成熟，是值得一试的开源替代品。",
       "description_en": "Legendary - A free and open-source replacement for the Epic Games Launcher",
@@ -5558,11 +5558,10 @@
       "slug": "jan",
       "category": "dev-tools",
       "github_url": "https://github.com/janhq/jan",
-      "stars": 46349,
+      "stars": 46379,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 45784,
         "2026-11-19": 45818,
         "2026-11-20": 45890,
         "2026-11-21": 45971,
@@ -5576,7 +5575,8 @@
         "2026-11-29": 46273,
         "2026-11-30": 46294,
         "2026-12-01": 46317,
-        "2026-12-02": 46349
+        "2026-12-02": 46349,
+        "2026-12-03": 46379
       },
       "description_zh": "Jan 是 ChatGPT 的开源替代品，可在您的计算机上 100% 离线运行。",
       "description_en": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
@@ -5630,11 +5630,10 @@
       "slug": "open-design",
       "category": "design-tools",
       "github_url": "https://github.com/nexu-io/open-design",
-      "stars": 110750,
+      "stars": 110882,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 108159,
         "2026-11-19": 108378,
         "2026-11-20": 108565,
         "2026-11-21": 108724,
@@ -5648,7 +5647,8 @@
         "2026-11-29": 110071,
         "2026-11-30": 110259,
         "2026-12-01": 110534,
-        "2026-12-02": 110750
+        "2026-12-02": 110750,
+        "2026-12-03": 110882
       },
       "description_zh": "Anthropic 的 Claude Design 的本地优先、开源替代方案。 19 项技能 ✨ 71 个品牌级设计系统 🖼 生成网络桌面移动原型幻灯片图像视频 HyperFrames 📦 沙盒预览 HTML/PDF/PPTX/MP4 导出 🤖 在 Claude Code / Codex / Cursor / Gemini / OpenCode / Qwen / Copilot / Hermes / Kimi CLI 上运行。 该项目在开源社区中拥有极高的知名度和活跃度，是同类替代方案中的领军者。",
       "description_en": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
@@ -5704,9 +5704,8 @@
       "github_url": "https://github.com/steipete/PSTCollectionView",
       "stars": 2527,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 2529,
         "2026-11-19": 2529,
         "2026-11-20": 2528,
         "2026-11-21": 2528,
@@ -5720,7 +5719,8 @@
         "2026-11-29": 2527,
         "2026-11-30": 2527,
         "2026-12-01": 2527,
-        "2026-12-02": 2527
+        "2026-12-02": 2527,
+        "2026-12-03": 2527
       },
       "description_zh": "开源，100% API 兼容替代 iOS4.3+ 的 UICollectionView 该项目在社区中已获得一定认可，功能完善，值得关注和尝试。",
       "description_en": "Open Source, 100% API compatible replacement of UICollectionView for iOS4.3+",
@@ -5742,11 +5742,10 @@
       "slug": "rustdesk",
       "category": "design-tools",
       "github_url": "https://github.com/rustdesk/rustdesk",
-      "stars": 132775,
+      "stars": 133039,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 129953,
         "2026-11-19": 130092,
         "2026-11-20": 130360,
         "2026-11-21": 130536,
@@ -5760,7 +5759,8 @@
         "2026-11-29": 131976,
         "2026-11-30": 132125,
         "2026-12-01": 132455,
-        "2026-12-02": 132775
+        "2026-12-02": 132775,
+        "2026-12-03": 133039
       },
       "description_zh": "一款专为自托管而设计的开源远程桌面应用程序，作为 TeamViewer 的替代品。 无论从功能完整度还是社区规模来看，这都是该领域最值得信赖的开源选择。",
       "description_en": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
@@ -5778,34 +5778,34 @@
       "date_added": "2026-06-10",
       "discussions": [
         {
-          "title": "Feature Proposal: Optional PyroWave ultra-low-latency GPU video codec (dlopen, feature-gated)",
-          "url": "https://github.com/rustdesk/rustdesk/discussions/17364",
-          "created_at": "2026-12-02T16:11:53Z",
-          "author": "Dgmtnz"
+          "title": "[Feature Request] Linux (Wayland/X11): Toggle monitor standby/power (DDC/CI) with hotkey and local input wake-up",
+          "url": "https://github.com/rustdesk/rustdesk/discussions/17394",
+          "created_at": "2026-12-03T22:08:33Z",
+          "author": "navr32"
         },
         {
-          "title": "Data for #15945: cannot reproduce the paged pool leak (Gpbm) on a second Windows host",
-          "url": "https://github.com/rustdesk/rustdesk/discussions/17363",
-          "created_at": "2026-12-02T14:48:53Z",
-          "author": "StarcevAlexander"
+          "title": "Scroll wheel of wireless mouse does not work when remotely connecting via tablet",
+          "url": "https://github.com/rustdesk/rustdesk/discussions/17380",
+          "created_at": "2026-12-03T15:43:09Z",
+          "author": "Conan-Ge"
         },
         {
-          "title": "UAC prompt freezes remote session after upgrading from 1.4.9 to 1.5.3 (installed version, Windows)",
-          "url": "https://github.com/rustdesk/rustdesk/discussions/17362",
-          "created_at": "2026-12-02T13:06:31Z",
-          "author": "Hazematiya2023"
+          "title": "Mouse wheel sensitivity needs to be increased",
+          "url": "https://github.com/rustdesk/rustdesk/discussions/17377",
+          "created_at": "2026-12-03T08:30:24Z",
+          "author": "aaronw2"
         },
         {
-          "title": "Hide the Cancel button in the \"Connected, waiting for image...\" dialog on desktop",
-          "url": "https://github.com/rustdesk/rustdesk/discussions/17360",
-          "created_at": "2026-12-02T13:01:44Z",
-          "author": "StarcevAlexander"
+          "title": "Unusable under Wayland when Intel Flex Memory is enabled",
+          "url": "https://github.com/rustdesk/rustdesk/discussions/17374",
+          "created_at": "2026-12-03T06:29:31Z",
+          "author": "dev-from-eighties"
         },
         {
-          "title": "WebRTC direct connection succeeds but is discarded in favour of an already-active relay (controller behind symmetric NAT)",
-          "url": "https://github.com/rustdesk/rustdesk/discussions/17351",
-          "created_at": "2026-12-01T21:44:38Z",
-          "author": "gparuolo"
+          "title": "Remote desktop stays frozen on the last frame without a connection-loss warning",
+          "url": "https://github.com/rustdesk/rustdesk/discussions/17369",
+          "created_at": "2026-12-02T17:06:26Z",
+          "author": "nostitos"
         }
       ]
     },
@@ -5817,9 +5817,8 @@
       "github_url": "https://github.com/kossakovsky/n8n-install",
       "stars": 967,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 963,
         "2026-11-19": 964,
         "2026-11-20": 964,
         "2026-11-21": 964,
@@ -5833,7 +5832,8 @@
         "2026-11-29": 966,
         "2026-11-30": 966,
         "2026-12-01": 967,
-        "2026-12-02": 967
+        "2026-12-02": 967,
+        "2026-12-03": 967
       },
       "description_zh": "自托管人工智能自动化平台。使用一个命令即可部署 n8n、Ollama、Flowise、RAG、Supabase 和 30 多种工具。自动 HTTPS。免费扎皮尔/做出替代方案。 作为较新的开源替代品，它在特定场景下已展现出不错的实用性。",
       "description_en": "One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.",
@@ -5888,11 +5888,10 @@
       "slug": "second-brain-cloudflare",
       "category": "ai-agent",
       "github_url": "https://github.com/rahilp/second-brain-cloudflare",
-      "stars": 884,
+      "stars": 886,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 868,
         "2026-11-19": 869,
         "2026-11-20": 869,
         "2026-11-21": 868,
@@ -5906,7 +5905,8 @@
         "2026-11-29": 880,
         "2026-11-30": 883,
         "2026-12-01": 884,
-        "2026-12-02": 884
+        "2026-12-02": 884,
+        "2026-12-03": 886
       },
       "description_zh": "每个人工智能工具都有一个内存层。存储任何内容一次 - 在 Claude、ChatGPT、Cursor 或任何 MCP 客户端中调用它。在 Cloudflare 的免费套餐上自行托管。 该项目虽然目前关注度不高，但功能独特，未来发展值得期待。",
       "description_en": "One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.",
@@ -5963,9 +5963,8 @@
       "github_url": "https://github.com/kossakovsky/selfhost-ai",
       "stars": 967,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 963,
         "2026-11-19": 964,
         "2026-11-20": 964,
         "2026-11-21": 964,
@@ -5979,7 +5978,8 @@
         "2026-11-29": 966,
         "2026-11-30": 966,
         "2026-12-01": 967,
-        "2026-12-02": 967
+        "2026-12-02": 967,
+        "2026-12-03": 967
       },
       "description_zh": "自托管人工智能自动化平台。使用一个命令即可部署 n8n、Ollama、Flowise、RAG、Supabase 和 30 多种工具。自动 HTTPS。免费扎皮尔/做出替代方案。 这是一个相对小众但功能定位清晰的开源替代方案，潜力可观。",
       "description_en": "One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.",
@@ -6036,9 +6036,8 @@
       "github_url": "https://github.com/myrosama/DaemonClient",
       "stars": 8,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 8,
         "2026-11-19": 8,
         "2026-11-20": 8,
         "2026-11-21": 9,
@@ -6052,7 +6051,8 @@
         "2026-11-29": 8,
         "2026-11-30": 8,
         "2026-12-01": 8,
-        "2026-12-02": 8
+        "2026-12-02": 8,
+        "2026-12-03": 8
       },
       "description_zh": "DaemonClient 是一款开源工具，允许利用现有基础设施自行托管免费、无限制且 100% 安全的云存储生态系统，而无需物理服务器 该项目是一个新兴的开源替代方案，具有独特的功能定位，值得一试。",
       "description_en": "Phosphor Cloud (Formerly DaemonClient) is an open-source tool that allows self-hosting a free, unlimited and post-quantum secured cloud storage ecosystem with the already available infrastructure and without the need for physical servers",
@@ -6075,11 +6075,10 @@
       "slug": "typesense",
       "category": "dev-tools",
       "github_url": "https://github.com/typesense/typesense",
-      "stars": 27199,
+      "stars": 27206,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 27153,
         "2026-11-19": 27158,
         "2026-11-20": 27163,
         "2026-11-21": 27165,
@@ -6093,7 +6092,8 @@
         "2026-11-29": 27187,
         "2026-11-30": 27190,
         "2026-12-01": 27193,
-        "2026-12-02": 27199
+        "2026-12-02": 27199,
+        "2026-12-03": 27206
       },
       "description_zh": "Algolia + Pinecone 的开源替代方案以及 ElasticSearch 的更易于使用的替代方案 🔍 ✨ 快速、容错、内存中模糊搜索引擎，用于构建令人愉悦的搜索体验 该项目在社区中拥有极高的人气，是同类替代方案中的佼佼者。",
       "description_en": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
@@ -6116,11 +6116,10 @@
       "slug": "open-generative-ai",
       "category": "ai-agent",
       "github_url": "https://github.com/Anil-matcha/Open-Generative-AI",
-      "stars": 37426,
+      "stars": 37567,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 35210,
         "2026-11-19": 35334,
         "2026-11-20": 35445,
         "2026-11-21": 35563,
@@ -6134,7 +6133,8 @@
         "2026-11-29": 36756,
         "2026-11-30": 36931,
         "2026-12-01": 37212,
-        "2026-12-02": 37426
+        "2026-12-02": 37426,
+        "2026-12-03": 37567
       },
       "description_zh": "AI 视频平台的无限制开源替代方案 — 免费 AI 图像和视频生成工作室，拥有 500 多个模型（Flux、Midjourney、Kling、Sora、Veo）。没有内容过滤器。自托管，麻省理工学院许可。 该项目已被大量用户验证，稳定性和功能性都值得肯定。",
       "description_en": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
@@ -6157,11 +6157,10 @@
       "slug": "tradingview-mcp",
       "category": "ai-agent",
       "github_url": "https://github.com/atilaahmettaner/tradingview-mcp",
-      "stars": 5364,
+      "stars": 5365,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 5305,
         "2026-11-19": 5309,
         "2026-11-20": 5315,
         "2026-11-21": 5317,
@@ -6175,7 +6174,8 @@
         "2026-11-29": 5352,
         "2026-11-30": 5357,
         "2026-12-01": 5360,
-        "2026-12-02": 5364
+        "2026-12-02": 5364,
+        "2026-12-03": 5365
       },
       "description_zh": "用于人工智能助手中的市场分析的 MCP 服务器：筛选器、多时间范围技术分析、加密货币、股票、外汇和期货的回测和情绪。 39 个工具。免费自托管，或使用托管版本 TradingMCP。 虽然 Star 数不算顶尖，但功能已相当成熟，是值得一试的开源替代品。",
       "description_en": "MCP server for market analysis in AI assistants: quotes, options, smart-money analysis, walk-forward backtests and news sentiment for stocks, crypto, FX and metals. 13 tools. Self-host free, or use the hosted version, TradingMCP.",
@@ -6198,11 +6198,10 @@
       "slug": "invisible-dots",
       "category": "ai-agent",
       "github_url": "https://github.com/feder-cr/invisible_dots",
-      "stars": 65,
+      "stars": 67,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 55,
         "2026-11-19": 55,
         "2026-11-20": 57,
         "2026-11-21": 57,
@@ -6215,7 +6214,8 @@
         "2026-11-29": 63,
         "2026-11-30": 65,
         "2026-12-01": 65,
-        "2026-12-02": 65
+        "2026-12-02": 65,
+        "2026-12-03": 67
       },
       "description_zh": "OpenAI Dots、Grok Bot 的开源、自托管替代品。旨在防止反机器人系统检测到。 这是一个刚刚起步的开源项目，虽然社区规模尚小，但创新性突出。",
       "description_en": "invisible dots: open-source, self-hosted alternative to OpenAI Dots, Grok Bot. Built to be undetectable by anti-bot systems.",
@@ -6238,11 +6238,10 @@
       "slug": "meetily",
       "category": "ai-agent",
       "github_url": "https://github.com/Zackriya-Solutions/meetily",
-      "stars": 33226,
+      "stars": 33259,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-11-18": 32779,
         "2026-11-19": 32820,
         "2026-11-20": 32890,
         "2026-11-21": 32933,
@@ -6256,7 +6255,8 @@
         "2026-11-29": 33121,
         "2026-11-30": 33145,
         "2026-12-01": 33178,
-        "2026-12-02": 33226
+        "2026-12-02": 33226,
+        "2026-12-03": 33259
       },
       "description_zh": "适用于 Windows 和 macOS 的隐私优先 AI 会议记录器。免费、开源（麻省理工学院）。设备上 Whisper/Parakeet 转录和说话者分类，无会议机器人。 Granola、Otter 和 Fireflies 的开源替代品。 高 Star 数和活跃的社区证明了它的价值，是一个非常靠谱的开源替代。",
       "description_en": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies.",
@@ -6311,9 +6311,9 @@
       "slug": "linkit",
       "category": "ai-agent",
       "github_url": "https://github.com/blue-idea/linkit",
-      "stars": 390,
+      "stars": 397,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
         "2026-11-19": 345,
         "2026-11-20": 351,
@@ -6328,7 +6328,8 @@
         "2026-11-29": 376,
         "2026-11-30": 378,
         "2026-12-01": 381,
-        "2026-12-02": 390
+        "2026-12-02": 390,
+        "2026-12-03": 397
       },
       "description_zh": "适用于桌面的 AI 书签管理器 — 本地优先、离线、稍后阅读和 PKM 工具，具有 AI 摘要、语义搜索、知识图和免费的自托管同步。 100% 免费，无付费墙，无广告。 虽然 Star 数还不高，但项目的功能和方向都很有特色，值得持续关注。",
       "description_en": "AI bookmark manager for desktop — local-first, offline, read-it-later and PKM tool with AI summaries, semantic search, knowledge graph, and free self-hosted sync. 100% free, no paywalls, no ads.",
@@ -6365,16 +6366,17 @@
       "slug": "snapotter",
       "category": "ai-agent",
       "github_url": "https://github.com/snapotter-hq/SnapOtter",
-      "stars": 3029,
+      "stars": 3031,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
         "2026-11-27": 3016,
         "2026-11-28": 3018,
         "2026-11-29": 3021,
         "2026-11-30": 3024,
         "2026-12-01": 3027,
-        "2026-12-02": 3029
+        "2026-12-02": 3029,
+        "2026-12-03": 3031
       },
       "description_zh": "适用于 PDF、图像、视频和音频的免费开源文件工具包。使用一个 Docker 命令在您自己的服务器上压缩、转换、OCR、删除背景和转录。 200 多个工具、本地 AI、REST API。 iLovePDF、TinyWow CloudConvert 和remove.bg 的替代品。 虽然 Star 数不算顶尖，但功能已相当成熟，是值得一试的开源替代品。",
       "description_en": "Free, open-source file toolkit for PDFs, images, video and audio. Compress, convert, OCR, remove backgrounds and transcribe on your own server with one Docker command. 200+ tools, local AI, REST API. An alternative to iLovePDF, TinyWow CloudConvert and remove.bg.",
@@ -6424,110 +6426,78 @@
       ]
     },
     {
-      "id": "auto-1796241726-381",
-      "name": "coolify",
-      "slug": "coolify",
-      "category": "dev-tools",
-      "github_url": "https://github.com/coollabsio/coolify",
-      "stars": 67520,
+      "id": "auto-1796341299-578",
+      "name": "localsend",
+      "slug": "localsend",
+      "category": "ai-agent",
+      "github_url": "https://github.com/localsend/localsend",
+      "stars": 102112,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-12-02": 67520
+        "2026-12-03": 102112
       },
-      "description_zh": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
-      "description_en": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+      "description_zh": "AirDrop 的开源跨平台替代品 作为 GitHub 上最受欢迎的项目之一，它的成熟度和生态远超同类替代品。",
+      "description_en": "An open-source cross-platform alternative to AirDrop",
       "alternative_to": "商业软件",
       "tags": [],
       "license": "Apache-2.0",
       "download_url": "",
       "featured": false,
-      "date_added": "2026-12-02",
+      "date_added": "2026-12-03",
       "discussions": [
         {
-          "title": "Allow scheduling of server reboot",
-          "url": "https://github.com/coollabsio/coolify/discussions/12776",
-          "created_at": "2026-12-02T16:02:21Z",
-          "author": "hades200082"
+          "title": "[Show & Tell] LocalReceive: A tiny, headless LocalSend receiver",
+          "url": "https://github.com/localsend/localsend/discussions/3810",
+          "created_at": "2026-12-03T13:17:09Z",
+          "author": "karlitos"
         },
         {
-          "title": "Allow mirroring the CDN and the Docker Hub images (postgres, redis) for restricted networks",
-          "url": "https://github.com/coollabsio/coolify/discussions/12775",
-          "created_at": "2026-12-02T15:06:00Z",
-          "author": "benjaminmee"
+          "title": "Adding Twi translation — how should a new language land?",
+          "url": "https://github.com/localsend/localsend/discussions/3776",
+          "created_at": "2026-11-28T01:55:42Z",
+          "author": "BuiltByDennis"
         },
         {
-          "title": "OpenTodo",
-          "url": "https://github.com/coollabsio/coolify/discussions/12774",
-          "created_at": "2026-12-02T14:42:34Z",
-          "author": "pixari"
+          "title": "Sending folders from Android to Windows does not retain folders and file names",
+          "url": "https://github.com/localsend/localsend/discussions/3775",
+          "created_at": "2026-11-27T13:08:42Z",
+          "author": "Sciamano72"
         },
         {
-          "title": "Canvas: open resources in a tabbed side panel (Deployments · Logs · Variables · Metrics · Terminal · Settings)",
-          "url": "https://github.com/coollabsio/coolify/discussions/12773",
-          "created_at": "2026-12-02T13:17:20Z",
-          "author": "Mrhamza01"
+          "title": "Turkish video about localsend (with English subtitles)",
+          "url": "https://github.com/localsend/localsend/discussions/3704",
+          "created_at": "2026-11-12T12:35:24Z",
+          "author": "melihsakarya"
         },
         {
-          "title": "Coneshare - Open-source self-hosted Virtual Data Room & DocSend / Papermark alternative",
-          "url": "https://github.com/coollabsio/coolify/discussions/12732",
-          "created_at": "2026-12-01T08:15:41Z",
-          "author": "xiez"
+          "title": "在使用 easytier组网虚拟区域网下的传输错误问题",
+          "url": "https://github.com/localsend/localsend/discussions/3671",
+          "created_at": "2026-11-04T08:24:19Z",
+          "author": "ckx000"
         }
       ]
     },
     {
-      "id": "auto-1796241735-162",
-      "name": "chatwoot",
-      "slug": "chatwoot",
-      "category": "ai-agent",
-      "github_url": "https://github.com/chatwoot/chatwoot",
-      "stars": 40924,
+      "id": "auto-1796341301-593",
+      "name": "astuto",
+      "slug": "astuto",
+      "category": "dev-tools",
+      "github_url": "https://github.com/astuto/astuto",
+      "stars": 2341,
       "version": "",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "stars_history": {
-        "2026-12-02": 40924
+        "2026-12-03": 2341
       },
-      "description_zh": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 该项目在社区中拥有极高的人气，是同类替代方案中的佼佼者。",
-      "description_en": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+      "description_zh": "免费、开源、自托管的客户反馈工具 虽然 Star 数不算顶尖，但功能已相当成熟，是值得一试的开源替代品。",
+      "description_en": "A free, open source, self-hosted customer feedback tool 🦊",
       "alternative_to": "商业软件",
       "tags": [],
-      "license": "NOASSERTION",
+      "license": "AGPL-3.0",
       "download_url": "",
       "featured": false,
-      "date_added": "2026-12-02",
-      "discussions": [
-        {
-          "title": "Self-hosted Chatwoot: supported API-only migration for our own WhatsApp numbers?",
-          "url": "https://github.com/orgs/chatwoot/discussions/16870",
-          "created_at": "2026-11-29T16:17:10Z",
-          "author": "mmbahadir"
-        },
-        {
-          "title": "Which Click-to-WhatsApp ad started a PAST chat? Recovering lost referral",
-          "url": "https://github.com/orgs/chatwoot/discussions/16758",
-          "created_at": "2026-11-21T15:54:39Z",
-          "author": "aelgazar1998-byte"
-        },
-        {
-          "title": "Voice: when the assignee misses a call, ring only their team",
-          "url": "https://github.com/orgs/chatwoot/discussions/16756",
-          "created_at": "2026-11-21T06:05:25Z",
-          "author": "mishave"
-        },
-        {
-          "title": "Allow Help Center Articles to Be Searched by Meta Attributes in the Dashboard",
-          "url": "https://github.com/orgs/chatwoot/discussions/16720",
-          "created_at": "2026-11-18T15:09:44Z",
-          "author": "Diavan"
-        },
-        {
-          "title": "v4.20.0",
-          "url": "https://github.com/orgs/chatwoot/discussions/16713",
-          "created_at": "2026-11-18T09:07:55Z",
-          "author": "sony-mathew"
-        }
-      ]
+      "date_added": "2026-12-03"
     }
   ],
   "pending_projects": [
@@ -6666,24 +6636,6 @@
       "description_en": "One-command installer for a self-hosted AI stack on your own server: n8n, Ollama, Open WebUI, OpenClaw, Dify, Flowise, Supabase, ComfyUI, Qdrant & 30+ tools. Docker Compose, automatic HTTPS via Caddy, built-in monitoring. Free Zapier/Make alternative.",
       "tags": [],
       "license": "Apache-2.0"
-    },
-    {
-      "github_url": "https://github.com/localsend/localsend",
-      "category": "ai-agent",
-      "alternative_to": "商业软件",
-      "description_zh": "An open-source cross-platform alternative to AirDrop",
-      "description_en": "An open-source cross-platform alternative to AirDrop",
-      "tags": [],
-      "license": "Apache-2.0"
-    },
-    {
-      "github_url": "https://github.com/astuto/astuto",
-      "category": "dev-tools",
-      "alternative_to": "商业软件",
-      "description_zh": "A free, open source, self-hosted customer feedback tool 🦊",
-      "description_en": "A free, open source, self-hosted customer feedback tool 🦊",
-      "tags": [],
-      "license": "AGPL-3.0"
     },
     {
       "github_url": "https://github.com/makeplane/plane",
